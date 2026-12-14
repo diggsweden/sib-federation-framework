@@ -1,0 +1,7 @@
+# Mellanfiler från markdown2rfc
+/*.xml
+/*/*.xml
+/[0-9]*/*.html
+
+.DS_Store
+.idea/
