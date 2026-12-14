@@ -64,8 +64,3 @@ sed -i.bak \
   -e 's/\([>0-9] *\)December \([0-9][0-9][0-9][0-9]<\)/\1december \2/g' \
   "$html_file"
 rm -f "$html_file.bak"
-
-# markdown2rfc turns the em dash in link texts into a hyphen. Restore it in
-# links to the appendices ("Bilaga A - ..." -> "Bilaga A &#8212; ...").
-sed -i.bak 's/\(<a [^>]*>Bilaga [A-Z]\) - /\1 \&#8212; /g' "$html_file"
-rm -f "$html_file.bak"

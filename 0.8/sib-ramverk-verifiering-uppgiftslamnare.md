@@ -1,10 +1,10 @@
 %%%
-title = "Tillämpningskrav och vägledning för verifiering av uppgiftslämnare – version 0.8 – platshållare"
+title = "Tillämpningskrav och vägledning för verifiering av uppgiftslämnare – version 0.8"
 abbrev = "sib-ramverk-verifiering-uppgiftslamnare"
 ipr = "none"
 workgroup = ""
 keyword = ["federationsramverk", "samordnad identitet och behörighet"]
-date = 2026-12-07T00:00:00Z
+date = 2026-12-14T00:00:00Z
 
 [seriesInfo]
 name = "Internet-Draft"
@@ -18,30 +18,54 @@ fullname = "Johan Tjäder"
 organization = "Myndigheten för digital förvaltning (Digg)"
 %%%
 
-.# Sammanfattning
+.# Status
 
-Det här är en platshållare för Tillämpningskrav och vägledning för verifiering av uppgiftslämnare i Federationsramverket, version 0.8 (pilotversion). Platshållaren beskriver vad dokumentet innehåller. Den återger inte dokumentets text och är inte normerande.
+**Status:** v. 0.8 "pilotversion"
 
-.# Diarienummer
-
-\<ÅÅÅÅ-nnnn\>
+* [Syfte och tillämpning](#avsnitt-syfte-och-tillampning)
+* [Vad andra parter kan förutsätta](#avsnitt-vad-andra-parter-kan-forutsatta)
+* [Krav och vägledning](#avsnitt-krav-och-vagledning)
+  * [1. Krav för verifiering av uppgiftslämnare](#avsnitt-1-krav-for-verifiering-av-uppgiftslamnare)
 
 {mainmatter}
 
-# Vad dokumentet innehåller {#innehall}
+{numbered="false" #avsnitt-syfte-och-tillampning}
+# Syfte och tillämpning
 
-Dokumentet anger krav och vägledning för hur anslutningsoperatören verifierar den uppgiftslämnare som lämnar in metadata vid registrering av tekniska komponenter. Syftet är att uppgifterna lämnas av en identifierad och verifierad uppgiftslämnare med rätt att agera för federationsmedlemmens räkning. Dokumentet beskriver vad andra parter kan förutsätta om en registrering enligt kraven.
+Syftet med dessa tillämpningskrav är att säkerställa att metadata som lämnas in vid registrering av tekniska komponenter har lämnats av en identifierad och verifierad uppgiftslämnare med rätt att agera för federationsmedlemmens räkning.
 
-Kraven och vägledningen omfattar kontroll av att organisationen är ansluten, identifiering av uppgiftslämnaren, kontroll av uppgiftslämnarens behörighet och loggning av inlämningen.
+{numbered="false" #avsnitt-vad-andra-parter-kan-forutsatta}
+# Vad andra parter kan förutsätta
 
-# Vem dokumentet riktar sig till {#malgrupp}
+Registrering enligt dessa krav innebär att anslutningsoperatören intygar att:
 
-Dokumentet beskriver anslutningsoperatörens kontroller vid registrering. Det berör också federationsmedlemmar och deras uppgiftslämnare.
+1. en identifierad och verifierad uppgiftslämnare har lämnat in uppgifterna
+2. uppgiftslämnaren hade rätt att agera för federationsmedlemmens räkning
+3. inlämningen är spårbar till en fysisk person
+4. metadata innehåller en referens till registreringspolicy-URI:xxxxxx
 
-# Hur dokumentet hänger ihop med övriga delar {#sammanhang}
+{numbered="false" #avsnitt-krav-och-vagledning}
+# Krav och vägledning
 
-Dokumentet är ett kravdokument i federationsramverket, under rubrikerna Krav på federationsroller och Registrering av protokollentiteter. Under samma rubrik finns [Tillämpningskrav och vägledning för verifiering av organisationskoppling](https://diggsweden.github.io/sib-federation-framework/0.8/sib-ramverk-verifiering-organisationskoppling.html) och [Tillämpningskrav och vägledning för verifiering av visningsnamn](https://diggsweden.github.io/sib-federation-framework/0.8/sib-ramverk-verifiering-visningsnamn.html). Dokumentet hänvisar till [Tillämpningskrav vid anslutning av federationsmedlemmar](https://diggsweden.github.io/sib-federation-framework/0.8/sib-ramverk-anslutning-federationsmedlemmar.html) för kontrollen av att organisationen är ansluten.
+{numbered="false" #avsnitt-1-krav-for-verifiering-av-uppgiftslamnare}
+## 1\. Krav för verifiering av uppgiftslämnare
 
-Om bestämmelser i ramverkets dokument är motstridiga gäller en tolkningsordning: huvuddokumentet går före bilagorna, och bilagorna går före kravdokumenten. Tolkningsordningen framgår av avsnitt 4.3 i [huvuddokumentet](https://diggsweden.github.io/sib-federation-framework/0.8/sib-ramverk.html).
+För att registrera enligt behörig teknisk kontakt ska anslutningsoperatören utföra nedanstående verifieringar.
+
+**1.1** verifiera att organisationen är ansluten enligt [Krav vid anslutning av federationmedlemmar](https://diggsweden.github.io/sib-federation-framework/0.8/sib-ramverk-anslutning-federationsmedlemmar.html)
+
+*Vägledning: Kontrollen ska säkerställa att den organisation som uppgifterna avser är ansluten och uppfyller de krav som gäller för registreringen.*
+
+**1.2** identifiera uppgiftslämnaren med stark identifiering, normalt med e-legitimation på minst tillitsnivå 3 eller metod med motsvarande tillförlitlighet, på ett sätt som möjliggör spårbarhet till fysisk person.
+
+*Vägledning: Kontrollen ska säkerställa att uppgiftslämnaren är en identifierad fysisk person och att identifieringen har tillräcklig tillförlitlighet för den aktuella registreringen. Identifieringen ska göra det möjligt att i efterhand spåra vem som lämnat eller ändrat uppgifter.*
+
+**1.3** verifiera att den identifierade uppgiftslämnaren har dokumenterad behörighet att lämna uppgifter för federationsmedlemmens räkning.
+
+*Vägledning: Kontroll sker mot tecknat anslutningsavtal och av federationsmedlemmen registrerade giltiga uppgiftslämnare.*
+
+**1.4** logga inlämningen med uppgift om vem, vad och när.
+
+*Vägledning: Loggningen ska säkerställa spårbarhet i registreringsärendet. Det ska framgå vem som lämnat eller ändrat uppgifter, vad som har gjorts och när det skedde.*
 
 {backmatter}

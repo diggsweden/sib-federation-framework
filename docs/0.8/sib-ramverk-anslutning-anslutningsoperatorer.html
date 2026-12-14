@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta content="Common,Latin" name="scripts">
 <meta content="initial-scale=1.0" name="viewport">
-<title>Tillämpningskrav vid anslutning av anslutningsoperatörer – version 0.8 – platshållare</title>
+<title>Tillämpningskrav vid anslutning av anslutningsoperatörer – version 0.8</title>
 <meta content="Johan Tjäder" name="author">
 <meta content="xml2rfc 3.16.0" name="generator">
 <meta content="federationsramverk" name="keyword">
-<meta content="samordnad identitet och beh&#246;righet" name="keyword">
+<meta content="samordnad identitet och behörighet" name="keyword">
 <meta content="sib-ramverk-anslutning-anslutningsoperatorer" name="ietf.draft">
 <!-- Generator version information:
   xml2rfc 3.16.0
@@ -28,7 +28,7 @@
     six 1.16.0
     wcwidth 0.2.6
 -->
-<link href="./sib-ramverk-anslutning-anslutningsoperatorer.xml" rel="alternate" type="application/rfc+xml">
+<link href="sib-ramverk-anslutning-anslutningsoperatorer.xml" rel="alternate" type="application/rfc+xml">
 <link href="#copyright" rel="license">
 <style type="text/css">/*
 
@@ -1216,7 +1216,7 @@ li > p:last-of-type:only-child {
 <dl id="identifiers">
 <dt class="label-published">Publicerad:</dt>
 <dd class="published">
-<time datetime="2026-12-07" class="published">7 december 2026</time>
+<time datetime="2026-12-14" class="published">14 december 2026</time>
     </dd>
 <dt class="label-authors">Författare:</dt>
 <dd class="authors">
@@ -1227,18 +1227,125 @@ li > p:last-of-type:only-child {
 </dd>
 </dl>
 </div>
-<h1 id="title">Tillämpningskrav vid anslutning av anslutningsoperatörer – version 0.8 – platshållare</h1>
+<h1 id="title">Tillämpningskrav vid anslutning av anslutningsoperatörer – version 0.8</h1>
 <section class="note" id="section-note.1">
-      <h2 id="name-sammanfattning">
-<a href="#name-sammanfattning" class="section-name selfRef">Sammanfattning</a>
-      </h2>
-<p id="section-note.1-1">Det här är en platshållare för Tillämpningskrav vid anslutning av anslutningsoperatörer i Federationsramverket, version 0.8 (pilotversion). Platshållaren beskriver vad dokumentet innehåller. Den återger inte dokumentets text och är inte normerande.<a href="#section-note.1-1" class="pilcrow">¶</a></p>
-</section>
-<section class="note" id="section-note.2">
-      <h2 id="name-diarienummer">
-<a href="#name-diarienummer" class="section-name selfRef">Diarienummer</a>
-      </h2>
-<p id="section-note.2-1">&lt;ÅÅÅÅ-nnnn&gt;<a href="#section-note.2-1" class="pilcrow">¶</a></p>
+<p id="section-note.1-1"><strong>Status:</strong> v. 0.8 "pilotversion"<a href="#section-note.1-1" class="pilcrow">¶</a></p>
+<ul class="compact note">
+<li class="compact note" id="section-note.1-2.1">
+          <a href="#avsnitt-syfte-och-tillampning">Syfte och tillämpning</a><a href="#section-note.1-2.1" class="pilcrow">¶</a>
+</li>
+        <li class="compact note" id="section-note.1-2.2">
+          <a href="#avsnitt-vad-andra-parter-kan-forutsatta">Vad andra parter kan förutsätta</a><a href="#section-note.1-2.2" class="pilcrow">¶</a>
+</li>
+        <li class="compact note" id="section-note.1-2.3">
+          <p id="section-note.1-2.3.1"><a href="#avsnitt-omfattning-och-avgransning">Omfattning och avgränsning</a><a href="#section-note.1-2.3.1" class="pilcrow">¶</a></p>
+<ul class="compact note">
+<li class="compact note" id="section-note.1-2.3.2.1">
+              <a href="#avsnitt-definitioner">Definitioner</a><a href="#section-note.1-2.3.2.1" class="pilcrow">¶</a>
+</li>
+          </ul>
+</li>
+        <li class="compact note" id="section-note.1-2.4">
+          <p id="section-note.1-2.4.1"><a href="#avsnitt-krav-och-vagledning">Krav och vägledning</a><a href="#section-note.1-2.4.1" class="pilcrow">¶</a></p>
+<ul class="compact note">
+<li class="compact note" id="section-note.1-2.4.2.1">
+              <a href="#avsnitt-1-ansokan-om-operatorskap">1. Ansökan om operatörskap</a><a href="#section-note.1-2.4.2.1" class="pilcrow">¶</a>
+</li>
+            <li class="compact note" id="section-note.1-2.4.2.2">
+              <a href="#avsnitt-2-verifiering-av-organisationsidentitet-och-sate">2. Verifiering av organisationsidentitet och säte</a><a href="#section-note.1-2.4.2.2" class="pilcrow">¶</a>
+</li>
+            <li class="compact note" id="section-note.1-2.4.2.3">
+              <a href="#avsnitt-3-organisationens-status-finansiella-stabilitet-och-agarstruktur">3. Organisationens status, finansiella stabilitet och ägarstruktur</a><a href="#section-note.1-2.4.2.3" class="pilcrow">¶</a>
+</li>
+            <li class="compact note" id="section-note.1-2.4.2.4">
+              <a href="#avsnitt-4-behorig-foretradare-och-avtalstecknande">4. Behörig företrädare och avtalstecknande</a><a href="#section-note.1-2.4.2.4" class="pilcrow">¶</a>
+</li>
+            <li class="compact note" id="section-note.1-2.4.2.5">
+              <p id="section-note.1-2.4.2.5.1"><a href="#avsnitt-5-behoriga-roller-gentemot-federationen">5. Behöriga roller gentemot federationen</a><a href="#section-note.1-2.4.2.5.1" class="pilcrow">¶</a></p>
+<ul class="compact note">
+<li class="compact note" id="section-note.1-2.4.2.5.2.1">
+                  <a href="#avsnitt-5-1-generella-krav">5.1 Generella krav</a><a href="#section-note.1-2.4.2.5.2.1" class="pilcrow">¶</a>
+</li>
+                <li class="compact note" id="section-note.1-2.4.2.5.2.2">
+                  <a href="#avsnitt-5-2-avtalstecknare">5.2 Avtalstecknare</a><a href="#section-note.1-2.4.2.5.2.2" class="pilcrow">¶</a>
+</li>
+                <li class="compact note" id="section-note.1-2.4.2.5.2.3">
+                  <a href="#avsnitt-5-3-behorig-verksamhetskontakt">5.3 Behörig verksamhetskontakt</a><a href="#section-note.1-2.4.2.5.2.3" class="pilcrow">¶</a>
+</li>
+                <li class="compact note" id="section-note.1-2.4.2.5.2.4">
+                  <a href="#avsnitt-5-4-behorig-teknisk-kontakt">5.4 Behörig teknisk kontakt</a><a href="#section-note.1-2.4.2.5.2.4" class="pilcrow">¶</a>
+</li>
+                <li class="compact note" id="section-note.1-2.4.2.5.2.5">
+                  <a href="#avsnitt-5-5-andring-av-rollinnehavare">5.5 Ändring av rollinnehavare</a><a href="#section-note.1-2.4.2.5.2.5" class="pilcrow">¶</a>
+</li>
+              </ul>
+</li>
+            <li class="compact note" id="section-note.1-2.4.2.6">
+              <p id="section-note.1-2.4.2.6.1"><a href="#avsnitt-6-organisationens-mognad-och-operativa-formaga">6. Organisationens mognad och operativa förmåga</a><a href="#section-note.1-2.4.2.6.1" class="pilcrow">¶</a></p>
+<ul class="compact note">
+<li class="compact note" id="section-note.1-2.4.2.6.2.1">
+                  <a href="#avsnitt-6-1-systematiskt-och-riskbaserat-informationssakerhetsarbete">6.1 Systematiskt och riskbaserat informationssäkerhetsarbete</a><a href="#section-note.1-2.4.2.6.2.1" class="pilcrow">¶</a>
+</li>
+                <li class="compact note" id="section-note.1-2.4.2.6.2.2">
+                  <a href="#avsnitt-6-2-uppfyllnad-av-grundlaggande-krav-pa-federationsinfrastrukturtjanster">6.2 Uppfyllnad av grundläggande krav på federationsinfrastrukturtjänster</a><a href="#section-note.1-2.4.2.6.2.2" class="pilcrow">¶</a>
+</li>
+                <li class="compact note" id="section-note.1-2.4.2.6.2.3">
+                  <a href="#avsnitt-6-3-operatorens-dokumentation-av-egna-verifieringar-av-federationsmedlemmar">6.3 Operatörens dokumentation av egna verifieringar av federationsmedlemmar</a><a href="#section-note.1-2.4.2.6.2.3" class="pilcrow">¶</a>
+</li>
+                <li class="compact note" id="section-note.1-2.4.2.6.2.4">
+                  <a href="#avsnitt-6-4-verifiering-av-tillampning-av-anslutnings-och-registreringskraven">6.4 Verifiering av tillämpning av anslutnings- och registreringskraven</a><a href="#section-note.1-2.4.2.6.2.4" class="pilcrow">¶</a>
+</li>
+                <li class="compact note" id="section-note.1-2.4.2.6.2.5">
+                  <a href="#avsnitt-6-5-kontinuitet">6.5 Kontinuitet</a><a href="#section-note.1-2.4.2.6.2.5" class="pilcrow">¶</a>
+</li>
+              </ul>
+</li>
+            <li class="compact note" id="section-note.1-2.4.2.7">
+              <a href="#avsnitt-7-sparbarhet-och-dokumentation-av-federationsoperatorens-provning">7. Spårbarhet och dokumentation av federationsoperatörens prövning</a><a href="#section-note.1-2.4.2.7" class="pilcrow">¶</a>
+</li>
+            <li class="compact note" id="section-note.1-2.4.2.8">
+              <a href="#avsnitt-8-oberoende-kanalbekraftelse-metod">8. Oberoende kanalbekräftelse - metod</a><a href="#section-note.1-2.4.2.8" class="pilcrow">¶</a>
+</li>
+            <li class="compact note" id="section-note.1-2.4.2.9">
+              <p id="section-note.1-2.4.2.9.1"><a href="#avsnitt-9-livscykelhantering-verifiering-och-kontroll-over-tid">9. Livscykelhantering - verifiering och kontroll över tid</a><a href="#section-note.1-2.4.2.9.1" class="pilcrow">¶</a></p>
+<ul class="compact note">
+<li class="compact note" id="section-note.1-2.4.2.9.2.1">
+                  <a href="#avsnitt-9-1-periodisk-re-verifiering-av-organisationsuppgifter">9.1 Periodisk re-verifiering av organisationsuppgifter</a><a href="#section-note.1-2.4.2.9.2.1" class="pilcrow">¶</a>
+</li>
+                <li class="compact note" id="section-note.1-2.4.2.9.2.2">
+                  <a href="#avsnitt-9-2-fysisk-revision">9.2 Fysisk revision</a><a href="#section-note.1-2.4.2.9.2.2" class="pilcrow">¶</a>
+</li>
+                <li class="compact note" id="section-note.1-2.4.2.9.2.3">
+                  <a href="#avsnitt-9-3-handelsestyrd-re-verifiering">9.3 Händelsestyrd re-verifiering</a><a href="#section-note.1-2.4.2.9.2.3" class="pilcrow">¶</a>
+</li>
+                <li class="compact note" id="section-note.1-2.4.2.9.2.4">
+                  <a href="#avsnitt-9-4-uppfoljning-av-tredjepartsutlatande">9.4 Uppföljning av tredjepartsutlåtande</a><a href="#section-note.1-2.4.2.9.2.4" class="pilcrow">¶</a>
+</li>
+                <li class="compact note" id="section-note.1-2.4.2.9.2.5">
+                  <a href="#avsnitt-9-5-incidenthantering-och-atgardstrappor">9.5 Incidenthantering och åtgärdstrappor</a><a href="#section-note.1-2.4.2.9.2.5" class="pilcrow">¶</a>
+</li>
+              </ul>
+</li>
+            <li class="compact note" id="section-note.1-2.4.2.10">
+              <p id="section-note.1-2.4.2.10.1"><a href="#avsnitt-10-avveckling-overlatelse-och-exit-hantering">10. Avveckling, överlåtelse och exit-hantering</a><a href="#section-note.1-2.4.2.10.1" class="pilcrow">¶</a></p>
+<ul class="compact note">
+<li class="compact note" id="section-note.1-2.4.2.10.2.1">
+                  <a href="#avsnitt-10-1-krav-pa-plan-for-kontrollerad-avveckling">10.1 Krav på plan för kontrollerad avveckling</a><a href="#section-note.1-2.4.2.10.2.1" class="pilcrow">¶</a>
+</li>
+                <li class="compact note" id="section-note.1-2.4.2.10.2.2">
+                  <a href="#avsnitt-10-2-medlemskontinuitet-vid-avslut-av-operatorskap">10.2 Medlemskontinuitet vid avslut av operatörskap</a><a href="#section-note.1-2.4.2.10.2.2" class="pilcrow">¶</a>
+</li>
+                <li class="compact note" id="section-note.1-2.4.2.10.2.3">
+                  <a href="#avsnitt-10-3-uttrade-ur-tillitskedjan">10.3 Utträde ur tillitskedjan</a><a href="#section-note.1-2.4.2.10.2.3" class="pilcrow">¶</a>
+</li>
+              </ul>
+</li>
+            <li class="compact note" id="section-note.1-2.4.2.11">
+              <a href="#avsnitt-11-dokumentation-av-process-och-rutin">11. Dokumentation av process och rutin</a><a href="#section-note.1-2.4.2.11" class="pilcrow">¶</a>
+</li>
+          </ul>
+</li>
+      </ul>
 </section>
 <div id="toc">
 <section id="section-toc.1">
@@ -1247,46 +1354,538 @@ li > p:last-of-type:only-child {
         </h2>
 <nav class="toc"><ul class="compact toc ulBare ulEmpty">
 <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.1">
-            <p id="section-toc.1-1.1.1" class="keepWithNext"><a href="#section-1" class="auto internal xref">1</a>.  <a href="#name-vad-dokumentet-inneh229ller" class="internal xref">Vad dokumentet inneh&#229;ller</a></p>
+            <p id="section-toc.1-1.1.1" class="keepWithNext"><a href="#section-1" class="auto internal xref"></a><a href="#name-syfte-och-tillampning" class="internal xref">Syfte och tillämpning</a></p>
 </li>
           <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.2">
-            <p id="section-toc.1-1.2.1" class="keepWithNext"><a href="#section-2" class="auto internal xref">2</a>.  <a href="#name-vem-dokumentet-riktar-sig-t" class="internal xref">Vem dokumentet riktar sig till</a></p>
+            <p id="section-toc.1-1.2.1" class="keepWithNext"><a href="#section-2" class="auto internal xref"></a><a href="#name-vad-andra-parter-kan-foruts" class="internal xref">Vad andra parter kan förutsätta</a></p>
 </li>
           <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.3">
-            <p id="section-toc.1-1.3.1" class="keepWithNext"><a href="#section-3" class="auto internal xref">3</a>.  <a href="#name-hur-dokumentet-h228nger-iho" class="internal xref">Hur dokumentet h&#228;nger ihop med &#246;vriga delar</a></p>
+            <p id="section-toc.1-1.3.1"><a href="#section-3" class="auto internal xref"></a><a href="#name-omfattning-och-avgransning" class="internal xref">Omfattning och avgränsning</a></p>
+<ul class="compact toc ulBare ulEmpty">
+<li class="compact toc ulBare ulEmpty" id="section-toc.1-1.3.2.1">
+                <p id="section-toc.1-1.3.2.1.1" class="keepWithNext"><a href="#section-3.1" class="auto internal xref"></a><a href="#name-definitioner" class="internal xref">Definitioner</a></p>
+</li>
+            </ul>
 </li>
           <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.4">
-            <p id="section-toc.1-1.4.1"><a href="#appendix-A" class="auto internal xref"></a><a href="#name-authors-address" class="internal xref">Kontakt</a></p>
+            <p id="section-toc.1-1.4.1"><a href="#section-4" class="auto internal xref"></a><a href="#name-krav-och-vagledning" class="internal xref">Krav och vägledning</a></p>
+<ul class="compact toc ulBare ulEmpty">
+<li class="compact toc ulBare ulEmpty" id="section-toc.1-1.4.2.1">
+                <p id="section-toc.1-1.4.2.1.1"><a href="#section-4.1" class="auto internal xref"></a><a href="#name-1-ansokan-om-operatorskap" class="internal xref">1. Ansökan om operatörskap</a></p>
+</li>
+              <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.4.2.2">
+                <p id="section-toc.1-1.4.2.2.1"><a href="#section-4.2" class="auto internal xref"></a><a href="#name-2-verifiering-av-organisati" class="internal xref">2. Verifiering av organisationsidentitet och säte</a></p>
+</li>
+              <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.4.2.3">
+                <p id="section-toc.1-1.4.2.3.1"><a href="#section-4.3" class="auto internal xref"></a><a href="#name-3-organisationens-status-fi" class="internal xref">3. Organisationens status, finansiella stabilitet och ägarstruktur</a></p>
+</li>
+              <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.4.2.4">
+                <p id="section-toc.1-1.4.2.4.1"><a href="#section-4.4" class="auto internal xref"></a><a href="#name-4-behorig-foretradare-och-a" class="internal xref">4. Behörig företrädare och avtalstecknande</a></p>
+</li>
+              <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.4.2.5">
+                <p id="section-toc.1-1.4.2.5.1"><a href="#section-4.5" class="auto internal xref"></a><a href="#name-5-behoriga-roller-gentemot-" class="internal xref">5. Behöriga roller gentemot federationen</a></p>
+<ul class="compact toc ulBare ulEmpty">
+<li class="compact toc ulBare ulEmpty" id="section-toc.1-1.4.2.5.2.1">
+                    <p id="section-toc.1-1.4.2.5.2.1.1"><a href="#section-4.5.1" class="auto internal xref"></a><a href="#name-51-generella-krav" class="internal xref">5.1 Generella krav</a></p>
+</li>
+                  <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.4.2.5.2.2">
+                    <p id="section-toc.1-1.4.2.5.2.2.1"><a href="#section-4.5.2" class="auto internal xref"></a><a href="#name-52-avtalstecknare" class="internal xref">5.2 Avtalstecknare</a></p>
+</li>
+                  <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.4.2.5.2.3">
+                    <p id="section-toc.1-1.4.2.5.2.3.1"><a href="#section-4.5.3" class="auto internal xref"></a><a href="#name-53-behorig-verksamhetskonta" class="internal xref">5.3 Behörig verksamhetskontakt</a></p>
+</li>
+                  <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.4.2.5.2.4">
+                    <p id="section-toc.1-1.4.2.5.2.4.1"><a href="#section-4.5.4" class="auto internal xref"></a><a href="#name-54-behorig-teknisk-kontakt" class="internal xref">5.4 Behörig teknisk kontakt</a></p>
+</li>
+                  <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.4.2.5.2.5">
+                    <p id="section-toc.1-1.4.2.5.2.5.1"><a href="#section-4.5.5" class="auto internal xref"></a><a href="#name-55-andring-av-rollinnehavar" class="internal xref">5.5 Ändring av rollinnehavare</a></p>
+</li>
+                </ul>
+</li>
+              <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.4.2.6">
+                <p id="section-toc.1-1.4.2.6.1"><a href="#section-4.6" class="auto internal xref"></a><a href="#name-6-organisationens-mognad-oc" class="internal xref">6. Organisationens mognad och operativa förmåga</a></p>
+<ul class="compact toc ulBare ulEmpty">
+<li class="compact toc ulBare ulEmpty" id="section-toc.1-1.4.2.6.2.1">
+                    <p id="section-toc.1-1.4.2.6.2.1.1"><a href="#section-4.6.1" class="auto internal xref"></a><a href="#name-61-systematiskt-och-riskbas" class="internal xref">6.1 Systematiskt och riskbaserat informationssäkerhetsarbete</a></p>
+</li>
+                  <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.4.2.6.2.2">
+                    <p id="section-toc.1-1.4.2.6.2.2.1"><a href="#section-4.6.2" class="auto internal xref"></a><a href="#name-62-uppfyllnad-av-grundlagga" class="internal xref">6.2 Uppfyllnad av grundläggande krav på federationsinfrastrukturtjänster</a></p>
+</li>
+                  <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.4.2.6.2.3">
+                    <p id="section-toc.1-1.4.2.6.2.3.1"><a href="#section-4.6.3" class="auto internal xref"></a><a href="#name-63-operatorens-dokumentatio" class="internal xref">6.3 Operatörens dokumentation av egna verifieringar av federationsmedlemmar</a></p>
+</li>
+                  <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.4.2.6.2.4">
+                    <p id="section-toc.1-1.4.2.6.2.4.1"><a href="#section-4.6.4" class="auto internal xref"></a><a href="#name-64-verifiering-av-tillampni" class="internal xref">6.4 Verifiering av tillämpning av anslutnings- och registreringskraven</a></p>
+</li>
+                  <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.4.2.6.2.5">
+                    <p id="section-toc.1-1.4.2.6.2.5.1"><a href="#section-4.6.5" class="auto internal xref"></a><a href="#name-65-kontinuitet" class="internal xref">6.5 Kontinuitet</a></p>
+</li>
+                </ul>
+</li>
+              <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.4.2.7">
+                <p id="section-toc.1-1.4.2.7.1"><a href="#section-4.7" class="auto internal xref"></a><a href="#name-7-sparbarhet-och-dokumentat" class="internal xref">7. Spårbarhet och dokumentation av federationsoperatörens prövning</a></p>
+</li>
+              <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.4.2.8">
+                <p id="section-toc.1-1.4.2.8.1"><a href="#section-4.8" class="auto internal xref"></a><a href="#name-8-oberoende-kanalbekraftels" class="internal xref">8. Oberoende kanalbekräftelse - metod</a></p>
+</li>
+              <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.4.2.9">
+                <p id="section-toc.1-1.4.2.9.1"><a href="#section-4.9" class="auto internal xref"></a><a href="#name-9-livscykelhantering-verifi" class="internal xref">9. Livscykelhantering - verifiering och kontroll över tid</a></p>
+<ul class="compact toc ulBare ulEmpty">
+<li class="compact toc ulBare ulEmpty" id="section-toc.1-1.4.2.9.2.1">
+                    <p id="section-toc.1-1.4.2.9.2.1.1"><a href="#section-4.9.1" class="auto internal xref"></a><a href="#name-91-periodisk-re-verifiering" class="internal xref">9.1 Periodisk re-verifiering av organisationsuppgifter</a></p>
+</li>
+                  <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.4.2.9.2.2">
+                    <p id="section-toc.1-1.4.2.9.2.2.1"><a href="#section-4.9.2" class="auto internal xref"></a><a href="#name-92-fysisk-revision" class="internal xref">9.2 Fysisk revision</a></p>
+</li>
+                  <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.4.2.9.2.3">
+                    <p id="section-toc.1-1.4.2.9.2.3.1"><a href="#section-4.9.3" class="auto internal xref"></a><a href="#name-93-handelsestyrd-re-verifie" class="internal xref">9.3 Händelsestyrd re-verifiering</a></p>
+</li>
+                  <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.4.2.9.2.4">
+                    <p id="section-toc.1-1.4.2.9.2.4.1"><a href="#section-4.9.4" class="auto internal xref"></a><a href="#name-94-uppfoljning-av-tredjepar" class="internal xref">9.4 Uppföljning av tredjepartsutlåtande</a></p>
+</li>
+                  <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.4.2.9.2.5">
+                    <p id="section-toc.1-1.4.2.9.2.5.1"><a href="#section-4.9.5" class="auto internal xref"></a><a href="#name-95-incidenthantering-och-at" class="internal xref">9.5 Incidenthantering och åtgärdstrappor</a></p>
+</li>
+                </ul>
+</li>
+              <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.4.2.10">
+                <p id="section-toc.1-1.4.2.10.1"><a href="#section-4.10" class="auto internal xref"></a><a href="#name-10-avveckling-overlatelse-o" class="internal xref">10. Avveckling, överlåtelse och exit-hantering</a></p>
+<ul class="compact toc ulBare ulEmpty">
+<li class="compact toc ulBare ulEmpty" id="section-toc.1-1.4.2.10.2.1">
+                    <p id="section-toc.1-1.4.2.10.2.1.1"><a href="#section-4.10.1" class="auto internal xref"></a><a href="#name-101-krav-pa-plan-for-kontro" class="internal xref">10.1 Krav på plan för kontrollerad avveckling</a></p>
+</li>
+                  <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.4.2.10.2.2">
+                    <p id="section-toc.1-1.4.2.10.2.2.1"><a href="#section-4.10.2" class="auto internal xref"></a><a href="#name-102-medlemskontinuitet-vid-" class="internal xref">10.2 Medlemskontinuitet vid avslut av operatörskap</a></p>
+</li>
+                  <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.4.2.10.2.3">
+                    <p id="section-toc.1-1.4.2.10.2.3.1"><a href="#section-4.10.3" class="auto internal xref"></a><a href="#name-103-uttrade-ur-tillitskedja" class="internal xref">10.3 Utträde ur tillitskedjan</a></p>
+</li>
+                </ul>
+</li>
+              <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.4.2.11">
+                <p id="section-toc.1-1.4.2.11.1"><a href="#section-4.11" class="auto internal xref"></a><a href="#name-11-dokumentation-av-process" class="internal xref">11. Dokumentation av process och rutin</a></p>
+</li>
+            </ul>
+</li>
+          <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.5">
+            <p id="section-toc.1-1.5.1"><a href="#appendix-A" class="auto internal xref"></a><a href="#name-authors-address" class="internal xref">Kontakt</a></p>
 </li>
         </ul>
 </nav>
 </section>
 </div>
-<div id="innehall">
+<div id="avsnitt-syfte-och-tillampning">
 <section id="section-1">
-      <h2 id="name-vad-dokumentet-inneh229ller">
-<a href="#section-1" class="section-number selfRef">1. </a><a href="#name-vad-dokumentet-inneh229ller" class="section-name selfRef">Vad dokumentet inneh&#229;ller</a>
+      <h2 id="name-syfte-och-tillampning">
+<a href="#name-syfte-och-tillampning" class="section-name selfRef">Syfte och tillämpning</a>
       </h2>
-<p id="section-1-1">Dokumentet anger krav och vägledning för verifiering, dokumentation och uppföljning av organisationer som ansöker om att verka som anslutningsoperatörer. Det beskriver vad federationsoperatören och federationsmedlemmarna kan förutsätta när en organisation har anslutits som anslutningsoperatör.<a href="#section-1-1" class="pilcrow">¶</a></p>
-<p id="section-1-2">Kraven och vägledningen omfattar ansökan om operatörskap, verifiering av organisationsidentitet och säte, organisationens status, finansiella stabilitet och ägarstruktur, behörig företrädare och avtalstecknande samt behöriga roller gentemot federationen.<a href="#section-1-2" class="pilcrow">¶</a></p>
-<p id="section-1-3">Dokumentet omfattar också organisationens mognad och operativa förmåga, spårbarhet och dokumentation av federationsoperatörens prövning, oberoende kanalbekräftelse, livscykelhantering samt avveckling, överlåtelse och exit-hantering.<a href="#section-1-3" class="pilcrow">¶</a></p>
+<p id="section-1-1">Detta dokument fastställer krav och vägledning för verifiering, dokumentation och uppföljning av organisationer som ansöker om att verka som anslutningsoperatörer inom Samordnad identitet och behörighet.<a href="#section-1-1" class="pilcrow">¶</a></p>
+<p id="section-1-2">En anslutningsoperatör intar en kritisk roll inom en federation. Till skillnad från en federationsmedlem som nyttjar federationens tjänster, är anslutningsoperatören en betrodd förmedlande part som utför verifieringar, hanterar anslutningsärenden och ansvarar för att federationsmedlemmarnas anslutningar uppfyller gällande krav. Operatörens tillförlitlighet är därmed en förutsättning för hela federationens systemtillit.<a href="#section-1-2" class="pilcrow">¶</a></p>
+<p id="section-1-3">Dokumentet syftar till att skapa förutsättningar för att federationsoperatören och övriga federationsmedlemmar ska kunna förlita sig på att anslutningsoperatören:<a href="#section-1-3" class="pilcrow">¶</a></p>
+<ul class="compact">
+<li class="compact" id="section-1-4.1">uppfyller de organisatoriska och legala krav som krävs för att verka i en betrodd infrastrukturroll,<a href="#section-1-4.1" class="pilcrow">¶</a>
+</li>
+        <li class="compact" id="section-1-4.2">har kapacitet, stabilitet och mognad att utföra sitt uppdrag kontinuerligt och tillförlitligt,<a href="#section-1-4.2" class="pilcrow">¶</a>
+</li>
+        <li class="compact" id="section-1-4.3">bedriver ett systematiskt och riskbaserat informationssäkerhetsarbete och uppfyller <em>Grundläggande krav på federationsinfrastrukturtjänster</em>,<a href="#section-1-4.3" class="pilcrow">¶</a>
+</li>
+        <li class="compact" id="section-1-4.4">har infört och tillämpar processer och rutiner i enlighet med federationens regelverk, och dokumenterar sina egna verifieringar av federationsmedlemmar,<a href="#section-1-4.4" class="pilcrow">¶</a>
+</li>
+        <li class="compact" id="section-1-4.5">agerar i enlighet med federationens regelverk och kan hållas ansvarig för sin verksamhet.<a href="#section-1-4.5" class="pilcrow">¶</a>
+</li>
+      </ul>
+<p id="section-1-5">Dokumentet förhåller sig till <em>Grundläggande krav på federationsinfrastrukturtjänster</em>, som anger miniminivåer för de tekniska och organisatoriska komponenter (t.ex. intermediate entity) som anslutningsoperatören tillhandahåller. Detta dokument reglerar processkraven, d.v.s. hur operatörens organisation prövas och hur uppfyllnaden av grundkraven styrks, tas emot och följs upp medan komponentkraven ställs i grundkraven.<a href="#section-1-5" class="pilcrow">¶</a></p>
+<p id="section-1-6">För att förstå den fullständiga kravbilden behöver detta dokument läsas tillsammans med <em>Grundläggande krav på federationsinfrastrukturtjänster</em> (de tekniska komponentkraven, inklusive granskningsmodellen) samt <em>Tillämpningskrav vid anslutning av federationsmedlemmar</em> och <em>Registrering av protokollentiteter</em>.<a href="#section-1-6" class="pilcrow">¶</a></p>
+<p id="section-1-7">Dokumentet ska operationaliseras av en intern process hos federationsoperatören<a href="#section-1-7" class="pilcrow">¶</a></p>
 </section>
 </div>
-<div id="malgrupp">
+<div id="avsnitt-vad-andra-parter-kan-forutsatta">
 <section id="section-2">
-      <h2 id="name-vem-dokumentet-riktar-sig-t">
-<a href="#section-2" class="section-number selfRef">2. </a><a href="#name-vem-dokumentet-riktar-sig-t" class="section-name selfRef">Vem dokumentet riktar sig till</a>
+      <h2 id="name-vad-andra-parter-kan-foruts">
+<a href="#name-vad-andra-parter-kan-foruts" class="section-name selfRef">Vad andra parter kan förutsätta</a>
       </h2>
-<p id="section-2-1">Dokumentet beskriver federationsoperatörens prövning och uppföljning av anslutningsoperatörer. Det berör också organisationer som ansöker om att bli anslutningsoperatör.<a href="#section-2-1" class="pilcrow">¶</a></p>
+<p id="section-2-1">När en organisation ansluts som anslutningsoperatör enligt detta dokument kan federationsoperatören och övriga federationsmedlemmar förutsätta att operatörens organisationsidentitet har verifierats mot lämpliga och relevanta källor och att dess finansiella ställning och ägarstruktur har bedömts tillräckliga för att upprätthålla kontinuitet i infrastrukturrollen. Den person som tecknat operatörsavtalet har ett verifierat och dokumenterat mandat att binda organisationen, och operatören har utsett namngivna personer i behöriga roller gentemot federationen med dokumenterade mandat.<a href="#section-2-1" class="pilcrow">¶</a></p>
+<p id="section-2-2">Operatören bedriver ett systematiskt och riskbaserat informationssäkerhetsarbete och uppfyller de grundläggande kraven för federationsinfrastrukturtjänster, styrkt genom ett tredjepartsutlåtande som federationsoperatören tagit emot och bedömt. Operatören tillämpar dokumenterade processer för tillämpningskraven vid anslutning av federationsmedlemmar och för registrering, och dokumenterar sina egna verifieringar av federationsmedlemmar på ett spårbart sätt.<a href="#section-2-2" class="pilcrow">¶</a></p>
+<p id="section-2-3">Federationsoperatören genomför löpande och händelsestyrd tillsyn och kan uppvisa verifieringshandlingar vid begäran. Det finns dokumenterade planer för verksamhetskontinuitet och för kontrollerad avveckling, så att anslutna federationsmedlemmars verksamhet påverkas så lite som möjligt vid störning eller avslut av operatörskapet.<a href="#section-2-3" class="pilcrow">¶</a></p>
 </section>
 </div>
-<div id="sammanhang">
+<div id="avsnitt-omfattning-och-avgransning">
 <section id="section-3">
-      <h2 id="name-hur-dokumentet-h228nger-iho">
-<a href="#section-3" class="section-number selfRef">3. </a><a href="#name-hur-dokumentet-h228nger-iho" class="section-name selfRef">Hur dokumentet h&#228;nger ihop med &#246;vriga delar</a>
+      <h2 id="name-omfattning-och-avgransning">
+<a href="#name-omfattning-och-avgransning" class="section-name selfRef">Omfattning och avgränsning</a>
       </h2>
-<p id="section-3-1">Dokumentet är ett kravdokument i federationsramverket, under rubriken Krav på federationsroller. Det läses tillsammans med <a href="https://diggsweden.github.io/sib-federation-framework/0.8/sib-ramverk-krav-federationsinfrastrukturtjanster.html">Grundl&#228;ggande krav p&#229; federationsinfrastrukturtj&#228;nster</a>, som anger de tekniska komponentkraven och granskningsmodellen. Det läses också tillsammans med <a href="https://diggsweden.github.io/sib-federation-framework/0.8/sib-ramverk-anslutning-federationsmedlemmar.html">Till&#228;mpningskrav vid anslutning av federationsmedlemmar</a> och dokumenten om registrering av protokollentiteter: <a href="https://diggsweden.github.io/sib-federation-framework/0.8/sib-ramverk-verifiering-organisationskoppling.html">Till&#228;mpningskrav och v&#228;gledning f&#246;r verifiering av organisationskoppling</a>, <a href="https://diggsweden.github.io/sib-federation-framework/0.8/sib-ramverk-verifiering-uppgiftslamnare.html">Till&#228;mpningskrav och v&#228;gledning f&#246;r verifiering av uppgiftsl&#228;mnare</a> och <a href="https://diggsweden.github.io/sib-federation-framework/0.8/sib-ramverk-verifiering-visningsnamn.html">Till&#228;mpningskrav och v&#228;gledning f&#246;r verifiering av visningsnamn</a>.<a href="#section-3-1" class="pilcrow">¶</a></p>
-<p id="section-3-2">Om bestämmelser i ramverkets dokument är motstridiga gäller en tolkningsordning: huvuddokumentet går före bilagorna, och bilagorna går före kravdokumenten. Tolkningsordningen framgår av avsnitt 4.3 i <a href="https://diggsweden.github.io/sib-federation-framework/0.8/sib-ramverk.html">huvuddokumentet</a>.<a href="#section-3-2" class="pilcrow">¶</a></p>
+<p id="section-3-1">Detta dokument gäller kontroller och processer som rör juridisk organisationsidentitet, finansiell stabilitet, ägarstruktur, behöriga företrädare och roller, organisatorisk mognad och operativ förmåga, informationssäkerhetsarbete samt tillämpar de krav som gäller vid anslutning av federationsmedlemmar och registrering av dess protokollentiteter.<a href="#section-3-1" class="pilcrow">¶</a></p>
+<p id="section-3-2">Dokumentet omfattar inte:<a href="#section-3-2" class="pilcrow">¶</a></p>
+<ul class="compact">
+<li class="compact" id="section-3-3.1">
+          <strong>Teknisk drift av anslutningstjänsten.</strong> Detaljerade krav på anslutningstjänstens (intermediate entity) tekniska drift, tillgänglighet, metadata-publicering och nyckelhantering. Sådana krav anges i <em>Grundläggande krav på federationsinfrastrukturtjänster.</em><a href="#section-3-3.1" class="pilcrow">¶</a>
+</li>
+        <li class="compact" id="section-3-3.2">
+          <strong>Komponentinterna administratörsroller.</strong> De interna administratörs- och driftroller som grundkraven ställer krav på inom själva komponenten regleras i grundkraven, inte här. Detta dokument reglerar de behöriga roller som anmäls gentemot federationen.<a href="#section-3-3.2" class="pilcrow">¶</a>
+</li>
+        <li class="compact" id="section-3-3.3">
+          <strong>Åtkomst- och verksamhetsbeslut.</strong> Beslut om åtkomst, tjänstespecifika behörigheter eller verksamhetsmässiga efterlevnadsbedömningar gentemot enskilda federationsmedlemmar. Anslutningsoperatören agerar som förmedlande och verifierande aktör, inte som beslutande part i förhållande till federationsmedlemmars åtkomst.<a href="#section-3-3.3" class="pilcrow">¶</a>
+</li>
+      </ul>
+<div id="avsnitt-definitioner">
+<section id="section-3.1">
+        <h3 id="name-definitioner">
+<a href="#name-definitioner" class="section-name selfRef">Definitioner</a>
+        </h3>
+<p id="section-3.1-1">Se <a href="https://diggsweden.github.io/sib-federation-framework/0.8/sib-ramverk-bilaga-a-definitioner.html">Bilaga A — Definitioner</a><a href="#section-3.1-1" class="pilcrow">¶</a></p>
+</section>
+</div>
+</section>
+</div>
+<div id="avsnitt-krav-och-vagledning">
+<section id="section-4">
+      <h2 id="name-krav-och-vagledning">
+<a href="#name-krav-och-vagledning" class="section-name selfRef">Krav och vägledning</a>
+      </h2>
+<div id="avsnitt-1-ansokan-om-operatorskap">
+<section id="section-4.1">
+        <h3 id="name-1-ansokan-om-operatorskap">
+<a href="#name-1-ansokan-om-operatorskap" class="section-name selfRef">1. Ansökan om operatörskap</a>
+        </h3>
+<p id="section-4.1-1"><strong>1.1</strong> Den anslutande organisationen ansöker om att verka som anslutningsoperatör hos federationsoperatören för en federation.<a href="#section-4.1-1" class="pilcrow">¶</a></p>
+<p id="section-4.1-2"><em>Vägledning: Ansökan utgör den formella initieringen av anslutningsärendet och triggar de kontroller som föreskrivs i detta dokument.</em><a href="#section-4.1-2" class="pilcrow">¶</a></p>
+<p id="section-4.1-3"><strong>1.2</strong> Ansökan ska undertecknas av behörig företrädare för den anslutande organisationen. Anslutande organisation ska på begäran kunna styrka företrädarens rätt att företräda organisationen i anslutningsärendet.<a href="#section-4.1-3" class="pilcrow">¶</a></p>
+<p id="section-4.1-4"><em>Vägledning: Kravet säkerställer att ansökan är förankrad hos en person med mandat att agera för organisationens räkning. Det är inte nödvändigt att samma person som undertecknar ansökan också tecknar det slutliga operatörsavtalet, men behörighetsgrunden ska i båda fallen kunna styrkas.</em><a href="#section-4.1-4" class="pilcrow">¶</a></p>
+<p id="section-4.1-5"><strong>1.3</strong> I ansökan ska den anslutande organisationen ange (a) organisationens namn, (b) organisationsnummer eller motsvarande nationell identifierare, (c) postadress, samt (d) uppgifter om vem som är behörig företrädare.<a href="#section-4.1-5" class="pilcrow">¶</a></p>
+<p id="section-4.1-6"><em>Vägledning: Uppgifterna ska vara tillräckliga för att federationsoperatören ska kunna genomföra organisationsverifieringen enligt avsnitt 2.</em><a href="#section-4.1-6" class="pilcrow">¶</a></p>
+<p id="section-4.1-7"><strong>1.4</strong> Den anslutande organisationen ska i ansökan ange beställare (kontaktperson för anslutningsärendet). Federationsoperatören ska styrka att beställaren kan kopplas till organisationen genom minst en av följande metoder: (a) skriftlig fullmakt/delegation som anger att beställaren får driva anslutningsärendet, eller (b) oberoende kanalbekräftelse enligt avsnitt 8.<a href="#section-4.1-7" class="pilcrow">¶</a></p>
+<p id="section-4.1-8"><em>Vägledning: Beställaren är en processroll, d.v.s. den som driver ärendet praktiskt. Tillhörighetskontrollen avser att säkerställa att den som interagerar med federationsoperatören faktiskt representerar organisationen. Kontrollen avser inte att verifiera beställarens rätt att ingå avtal; det hanteras i avsnitt 4.</em><a href="#section-4.1-8" class="pilcrow">¶</a></p>
+</section>
+</div>
+<div id="avsnitt-2-verifiering-av-organisationsidentitet-och-sate">
+<section id="section-4.2">
+        <h3 id="name-2-verifiering-av-organisati">
+<a href="#name-2-verifiering-av-organisati" class="section-name selfRef">2. Verifiering av organisationsidentitet och säte</a>
+        </h3>
+<p id="section-4.2-1"><strong>2.1</strong> Den anslutande organisationen ska vara etablerad och registrerad som juridisk person i en stat inom Europeiska ekonomiska samarbetsområdet (EU/EES), ha ett giltigt och entydigt organisationsnummer eller motsvarande nationell identifierare samt ha sitt registrerade säte inom EU/EES.<a href="#section-4.2-1" class="pilcrow">¶</a></p>
+<p id="section-4.2-2"><em>Vägledning: Kravet säkerställer att organisationen är en identifierbar juridisk person.</em><a href="#section-4.2-2" class="pilcrow">¶</a></p>
+<p id="section-4.2-3"><strong>2.2</strong> Den anslutande organisationen ska på begäran av federationsoperatören lämna dokumentation som motsvarar kopia på registreringsbevis utfärdat av behörig officiell myndighet. Dokumentationen ska vara aktuell.<a href="#section-4.2-3" class="pilcrow">¶</a></p>
+<p id="section-4.2-4"><em>Vägledning: Federationsoperatören bör tillämpa en tidsgräns för dokumentationens aktualitet, exempelvis att den inte får vara äldre än två månader räknat från ansökningsdagen.</em><a href="#section-4.2-4" class="pilcrow">¶</a></p>
+<p id="section-4.2-5"><strong>2.3</strong> Federationsoperatören ska verifiera organisationsnummer mot relevant nationellt myndighetsregister och dokumentera resultatet.<a href="#section-4.2-5" class="pilcrow">¶</a></p>
+<p id="section-4.2-6"><em>Vägledning: Verifieringen görs enligt den källa som gäller för organisationens hemland, för svensk organisation i normalfallet mot Bolagsverket. För stiftelser kontrolleras detta i normalfallet hos Länsstyrelsen, och för organisation i annan EU/EES-stat mot motsvarande nationellt myndighetsregister. För organisation i annan EU/EES-stat ska federationsoperatören dokumentera vilken källa som använts, hur verifieringen gått till och varför bedömningen anses tillförlitlig. Krav på motsvarande tillförlitlighet som för svenska organisationer gäller. Verifieringen ska vara oberoende av de uppgifter organisationen själv har lämnat i ansökan, det handlar om att kontrollera påstådda uppgifter mot en betrodd källa.</em><a href="#section-4.2-6" class="pilcrow">¶</a></p>
+</section>
+</div>
+<div id="avsnitt-3-organisationens-status-finansiella-stabilitet-och-agarstruktur">
+<section id="section-4.3">
+        <h3 id="name-3-organisationens-status-fi">
+<a href="#name-3-organisationens-status-fi" class="section-name selfRef">3. Organisationens status, finansiella stabilitet och ägarstruktur</a>
+        </h3>
+<p id="section-4.3-1"><strong>3.1</strong> Organisationen ska vara aktiv och inte föremål för likvidation, konkurs, utmätning, företagsrekonstruktion, avveckling eller annan insolvensprocess, och inte vara registrerad som vilande, vid tidpunkten för anslutning. Federationsoperatören ska kontrollera detta mot relevanta myndighetsregister.<a href="#section-4.3-1" class="pilcrow">¶</a></p>
+<p id="section-4.3-2"><em>Vägledning: Syftet är att säkerställa att federationen består av verksamma aktörer vars identitet kan upprätthållas över tid. För svensk organisation görs kontrollen mot relevant nationellt myndighetsregister och för organisation i annan EU/EES-stat mot tillämpligt register i hemlandet, med dokumentation av metod och bedömning.</em><a href="#section-4.3-2" class="pilcrow">¶</a></p>
+<p id="section-4.3-3"><strong>3.2</strong> Organisationen ska uppvisa tillräcklig finansiell kapacitet för att fullgöra sitt uppdrag.<a href="#section-4.3-3" class="pilcrow">¶</a></p>
+<p id="section-4.3-4"><em>Vägledning: Som underlag används tillgängliga årsredovisningar, kreditupplysning eller annan tillförlitlig källa. Federationsoperatören fastställer i sin riskbedömning vilka kriterier som ska uppfyllas.</em><a href="#section-4.3-4" class="pilcrow">¶</a></p>
+<p id="section-4.3-5"><strong>3.3</strong> Svensk privat organisation som bedriver näringsverksamhet ska vara registrerad för F-skatt. Organisation i annan EU/EES-stat ska uppvisa motsvarande registrering som styrker rätt att bedriva näringsverksamhet i hemlandet.<a href="#section-4.3-5" class="pilcrow">¶</a></p>
+<p id="section-4.3-6"><em>Vägledning: Undantag kan medges om organisationsformen inte förutsätter sådan registrering, under förutsättning att den kontrollerande parten dokumenterar alternativ bedömning och motivering. Offentliga organisationer har andra registreringsförhållanden som ska beaktas.</em><a href="#section-4.3-6" class="pilcrow">¶</a></p>
+<p id="section-4.3-7"><strong>3.4</strong> Organisation som enligt lag (2017:631) om registrering av verkliga huvudmän är skyldig att anmäla uppgifter till Bolagsverket ska ha en aktuell och korrekt registrering.<a href="#section-4.3-7" class="pilcrow">¶</a></p>
+<p id="section-4.3-8"><em>Vägledning: För svensk organisation kontrolleras detta mot Bolagsverkets register; för organisation i annan EU/EES-stat mot tillämpligt nationellt register, med dokumentation av källa och bedömning.</em><a href="#section-4.3-8" class="pilcrow">¶</a></p>
+<p id="section-4.3-9"><strong>3.5</strong> Organisation som är undantagen från registreringsskyldighet (t.ex. statlig myndighet, börsnoterat bolag, kommun eller region) ska på begäran kunna redogöra för sin kontrollstruktur eller motsvarande behörighetsordning.<a href="#section-4.3-9" class="pilcrow">¶</a></p>
+<p id="section-4.3-10"><em>Vägledning: Organisation som är undantagen från registreringsskyldighet ska kunna redogöra för sin kontrollstruktur eller motsvarande behörighetsordning på begäran.</em><a href="#section-4.3-10" class="pilcrow">¶</a></p>
+<p id="section-4.3-11"><strong>3.6</strong> Anslutningsoperatören ska utan dröjsmål underrätta federationsoperatören om väsentliga förändringar i organisationens status, verkligt huvudmannaskap eller kontrollstruktur.<a href="#section-4.3-11" class="pilcrow">¶</a></p>
+<p id="section-4.3-12"><em>Vägledning: Underrättelseskyldigheten gäller redan från det att förändringen är känd för organisationen.</em><a href="#section-4.3-12" class="pilcrow">¶</a></p>
+</section>
+</div>
+<div id="avsnitt-4-behorig-foretradare-och-avtalstecknande">
+<section id="section-4.4">
+        <h3 id="name-4-behorig-foretradare-och-a">
+<a href="#name-4-behorig-foretradare-och-a" class="section-name selfRef">4. Behörig företrädare och avtalstecknande</a>
+        </h3>
+<p id="section-4.4-1"><strong>4.1</strong> Avtalstecknaren ska identifieras med stark identifiering, normalt elektroniskt genom e-legitimation på minst tillitsnivå 3 (eller metod med motsvarande tillförlitlighet).<a href="#section-4.4-1" class="pilcrow">¶</a></p>
+<p id="section-4.4-2"><em>Vägledning: Vid legitimering med utländsk e-legitimation utfärdad inom EU/EES ska denna uppfylla minst Level of Assurance Substantial (Väsentlig). Annan metod med motsvarande tillförlitlighet kan godtas om federationsoperatören dokumenterar bedömningen.</em><a href="#section-4.4-2" class="pilcrow">¶</a></p>
+<p id="section-4.4-3"><strong>4.2</strong> Federationsoperatören ska verifiera och dokumentera (a) vilken behörighetsgrund som gäller för organisationen vid avtalstecknande (t.ex. firmateckning, delegationsordning, fullmakt), samt (b) att den namngivna avtalstecknaren innehar denna behörighetsgrund vid tidpunkten för undertecknande.<a href="#section-4.4-3" class="pilcrow">¶</a></p>
+<p id="section-4.4-4"><em>Vägledning: Syftet är att säkerställa att operatörsavtalet är juridiskt bindande. Behörighetsgrunden varierar beroende på organisationsform, exempelvis firmateckning, delegationsordning eller fullmakt.</em><a href="#section-4.4-4" class="pilcrow">¶</a></p>
+<p id="section-4.4-5"><strong>4.3</strong> För privata organisationer ska behörig företrädare styrka firmateckningsrätt eller giltig fullmakt/delegation. Behörig företrädare ska verifieras mot relevant nationellt myndighetsregister.<a href="#section-4.4-5" class="pilcrow">¶</a></p>
+<p id="section-4.4-6"><em>Vägledning: För svensk organisation sker verifiering normalt mot register hos Bolagsverket; för organisation i annan EU/EES-stat mot motsvarande nationellt register, med dokumentation av källa och bedömning.</em><a href="#section-4.4-6" class="pilcrow">¶</a></p>
+<p id="section-4.4-7"><strong>4.4</strong> För offentliga organisationer ska federationsoperatören kontrollera vilken roll som är behörig att företräda organisationen och att avtalstecknaren innehar sådan roll, genom minst ett av följande alternativ: (a) formellt beslutsdokument (protokollutdrag, delegationsbeslut) undertecknat enligt organisationens delegationsordning, (b) bekräftelse från officiell e-postadress kopplad till myndighetens domän i kombination med offentlig hänvisning, eller (c) annan motsvarande tillförlitlig styrkning av behörighet, dokumenterad och motiverad av federationsoperatören.<a href="#section-4.4-7" class="pilcrow">¶</a></p>
+<p id="section-4.4-8"><em>Vägledning: Offentliga organisationer har andra behörighetsgrunder än privata. I normalfallet framgår behörigheten av en delegationsordning eller motsvarande internt styrdokument.</em><a href="#section-4.4-8" class="pilcrow">¶</a></p>
+</section>
+</div>
+<div id="avsnitt-5-behoriga-roller-gentemot-federationen">
+<section id="section-4.5">
+        <h3 id="name-5-behoriga-roller-gentemot-">
+<a href="#name-5-behoriga-roller-gentemot-" class="section-name selfRef">5. Behöriga roller gentemot federationen</a>
+        </h3>
+<div id="avsnitt-5-1-generella-krav">
+<section id="section-4.5.1">
+          <h4 id="name-51-generella-krav">
+<a href="#name-51-generella-krav" class="section-name selfRef">5.1 Generella krav</a>
+          </h4>
+<p id="section-4.5.1-1"><strong>5.1.1</strong> Anslutningsoperatören ska anmäla namngivna personer i de behöriga roller som anges i avsnitt 5.2–5.5. Federationsoperatören ska säkerställa att rollerna har utsetts och dokumentera vilka personerna är.<a href="#section-4.5.1-1" class="pilcrow">¶</a></p>
+<p id="section-4.5.1-2"><em>Vägledning: Behöriga roller ska innehas av namngivna fysiska personer med definierade och dokumenterade mandat att företräda anslutningsoperatören i specifika avseenden gentemot federationen. En behörig roll ska alltid innehas av en namngiven person, inte en funktion, befattning eller gruppbrevlåda. Utöver de behöriga rollerna kan operatören anmäla ytterligare kontakter för informationsspridning; sådana kontakter kan vara funktioner men saknar behörighet att utföra åtgärder som påverkar operatörskapet.</em><a href="#section-4.5.1-2" class="pilcrow">¶</a></p>
+<p id="section-4.5.1-3"><strong>5.1.2</strong> Varje rollinnehavare ska identifieras med personlig identifierare (t.ex. personnummer eller motsvarande) som dokumenteras i anslutningsärendet.<a href="#section-4.5.1-3" class="pilcrow">¶</a></p>
+<p id="section-4.5.1-4"><em>Vägledning: Identifieraren behövs för att kunna styrka rollinnehavarens identitet vid kontakt med federationsoperatören och vid åtgärder som rör operatörskapet.</em><a href="#section-4.5.1-4" class="pilcrow">¶</a></p>
+<p id="section-4.5.1-5"><strong>5.1.3</strong> Utsedda behöriga roller ska grundas på dokumenterad delegation eller fullmakt som anger roll, mandatets omfattning och eventuell tidsbegränsning.<a href="#section-4.5.1-5" class="pilcrow">¶</a></p>
+<p id="section-4.5.1-6"><em>Vägledning: Delegationen ska vara spårbar enligt avsnitt 7. Federationsoperatören bör säkerställa att delegeringens omfattning matchar den roll den avser.</em><a href="#section-4.5.1-6" class="pilcrow">¶</a></p>
+<p id="section-4.5.1-7"><strong>5.1.4</strong> En person får inte samtidigt inneha roller vars mandat står i konflikt med varandra.<a href="#section-4.5.1-7" class="pilcrow">¶</a></p>
+<p id="section-4.5.1-8"><em>Vägledning: Behörig verksamhetskontakt och behörig teknisk kontakt ska exempelvis inte vara samma person, eftersom verksamhetskontakten har mandat att utse och ersätta den tekniska kontakten.</em><a href="#section-4.5.1-8" class="pilcrow">¶</a></p>
+</section>
+</div>
+<div id="avsnitt-5-2-avtalstecknare">
+<section id="section-4.5.2">
+          <h4 id="name-52-avtalstecknare">
+<a href="#name-52-avtalstecknare" class="section-name selfRef">5.2 Avtalstecknare</a>
+          </h4>
+<p id="section-4.5.2-1"><strong>5.2.1</strong> Anslutningsoperatören ska ha en avtalstecknare som har juridisk rätt att företräda organisationen och ingå operatörsavtalet. Avtalstecknaren verifieras enligt avsnitt 4.<a href="#section-4.5.2-1" class="pilcrow">¶</a></p>
+<p id="section-4.5.2-2"><em>Vägledning: Det är i samband med avtalsingåendet som de övriga behöriga rollerna initialt utses. Rollen avser den juridiska befogenheten att binda organisationen vid avtal och medför inte i sig behörighet att hantera den tekniska anslutningen eller att anmäla löpande ändringar.</em><a href="#section-4.5.2-2" class="pilcrow">¶</a></p>
+</section>
+</div>
+<div id="avsnitt-5-3-behorig-verksamhetskontakt">
+<section id="section-4.5.3">
+          <h4 id="name-53-behorig-verksamhetskonta">
+<a href="#name-53-behorig-verksamhetskonta" class="section-name selfRef">5.3 Behörig verksamhetskontakt</a>
+          </h4>
+<p id="section-4.5.3-1"><strong>5.3.1</strong> Anslutningsoperatören ska utse minst en behörig verksamhetskontakt som har mandat att (a) anmäla uppgifter och ändringar som rör operatörskapet till federationsoperatören, inklusive avtals-, faktura- och adressfrågor, (b) utse och ersätta behörig teknisk kontakt, samt (c) begära ändringar som kräver verksamhetsmässigt beslut.<a href="#section-4.5.3-1" class="pilcrow">¶</a></p>
+<p id="section-4.5.3-2"><em>Vägledning: Verksamhetskontakten är operatörens primära kontaktpunkt för icke-tekniska ärenden gentemot federationsoperatören.</em><a href="#section-4.5.3-2" class="pilcrow">¶</a></p>
+</section>
+</div>
+<div id="avsnitt-5-4-behorig-teknisk-kontakt">
+<section id="section-4.5.4">
+          <h4 id="name-54-behorig-teknisk-kontakt">
+<a href="#name-54-behorig-teknisk-kontakt" class="section-name selfRef">5.4 Behörig teknisk kontakt</a>
+          </h4>
+<p id="section-4.5.4-1"><strong>5.4.1</strong> Anslutningsoperatören ska utse minst en behörig teknisk kontakt som har mandat att (a) hantera och anmäla uppgifter och ändringar som rör operatörens tekniska anslutning, inklusive teknisk metadata och certifikat, samt (b) ansvara för livscykelhantering av tekniska komponenter och (c) incidenthantering gentemot federationen.<a href="#section-4.5.4-1" class="pilcrow">¶</a></p>
+<p id="section-4.5.4-2"><em>Vägledning: Den tekniska kontakten ansvarar för operatörens tekniska anslutning i dess helhet. Rollen innefattar inte behörighet att ändra vem som är verksamhetskontakt eller att fatta beslut om avtalsmässiga förändringar.</em><a href="#section-4.5.4-2" class="pilcrow">¶</a></p>
+</section>
+</div>
+<div id="avsnitt-5-5-andring-av-rollinnehavare">
+<section id="section-4.5.5">
+          <h4 id="name-55-andring-av-rollinnehavar">
+<a href="#name-55-andring-av-rollinnehavar" class="section-name selfRef">5.5 Ändring av rollinnehavare</a>
+          </h4>
+<p id="section-4.5.5-1"><strong>5.5.1</strong> Ändring av behörig verksamhetskontakt ska initieras av behörig företrädare för anslutningsoperatören.<a href="#section-4.5.5-1" class="pilcrow">¶</a></p>
+<p id="section-4.5.5-2"><em>Vägledning: Behörig företrädare avser här en person med juridisk rätt att företräda organisationen, vilket kan vara den nuvarande avtalstecknaren eller en annan person med samma behörighetsgrund. Detta säkerställer att organisationen inte blir låst om den ursprungliga avtalstecknaren slutar.</em><a href="#section-4.5.5-2" class="pilcrow">¶</a></p>
+<p id="section-4.5.5-3"><strong>5.5.2</strong> Ändring av behörig teknisk kontakt ska initieras av behörig verksamhetskontakt.<a href="#section-4.5.5-3" class="pilcrow">¶</a></p>
+<p id="section-4.5.5-4"><em>Vägledning: Verksamhetskontakten har mandat att tillsätta och ersätta den tekniska kontakten, exempelvis vid personalförändringar.</em><a href="#section-4.5.5-4" class="pilcrow">¶</a></p>
+<p id="section-4.5.5-5"><strong>5.5.3</strong> Övriga behöriga roller och kontaktpersoner kan endast ändras på begäran av behörig företrädare för anslutningsoperatören.<a href="#section-4.5.5-5" class="pilcrow">¶</a></p>
+<p id="section-4.5.5-6"><strong>5.5.4</strong> Varje ändring av rollinnehavare ska dokumenteras enligt avsnitt 7.<a href="#section-4.5.5-6" class="pilcrow">¶</a></p>
+</section>
+</div>
+</section>
+</div>
+<div id="avsnitt-6-organisationens-mognad-och-operativa-formaga">
+<section id="section-4.6">
+        <h3 id="name-6-organisationens-mognad-oc">
+<a href="#name-6-organisationens-mognad-oc" class="section-name selfRef">6. Organisationens mognad och operativa förmåga</a>
+        </h3>
+<p id="section-4.6-1">Kraven i detta avsnitt ska så långt möjligt vara kontrollerbara och kunna härledas till en konkret kontroll. Där en bedömningsfråga kvarstår ska federationsoperatören dokumentera grunden för sin bedömning.<a href="#section-4.6-1" class="pilcrow">¶</a></p>
+<div id="avsnitt-6-1-systematiskt-och-riskbaserat-informationssakerhetsarbete">
+<section id="section-4.6.1">
+          <h4 id="name-61-systematiskt-och-riskbas">
+<a href="#name-61-systematiskt-och-riskbas" class="section-name selfRef">6.1 Systematiskt och riskbaserat informationssäkerhetsarbete</a>
+          </h4>
+<p id="section-4.6.1-1"><strong>6.1.1</strong> Anslutningsoperatören ska bedriva ett systematiskt informationssäkerhetsarbete som är anpassat till verksamhetens art, omfattning och risknivå, i enlighet med tillämpliga lagar och förordningar.<a href="#section-4.6.1-1" class="pilcrow">¶</a></p>
+<p id="section-4.6.1-2"><em>Vägledning: Kravet anses uppfyllt om operatören omfattas av och efterlever relevanta regulatoriska krav på informationssäkerhet, såsom cybersäkerhetslagen (genomförande av NIS2-direktivet). En operatör som inte omfattas av sådan reglering ska kunna visa att motsvarande systematiskt informationssäkerhetsarbete bedrivs för den del av verksamheten som berör federationsinfrastrukturtjänsten. Uppfyllnad verifieras via dokumentation som federationsoperatören kan ta del av.</em><a href="#section-4.6.1-2" class="pilcrow">¶</a></p>
+</section>
+</div>
+<div id="avsnitt-6-2-uppfyllnad-av-grundlaggande-krav-pa-federationsinfrastrukturtjanster">
+<section id="section-4.6.2">
+          <h4 id="name-62-uppfyllnad-av-grundlagga">
+<a href="#name-62-uppfyllnad-av-grundlagga" class="section-name selfRef">6.2 Uppfyllnad av grundläggande krav på federationsinfrastrukturtjänster</a>
+          </h4>
+<p id="section-4.6.2-1"><strong>6.2.1</strong> Tekniska och organisatoriska krav på anslutningstjänsten (intermediate entity) anges i <em>Grundläggande krav på federationsinfrastrukturtjänster</em>. Anslutningsoperatören ska styrka att grundkraven är uppfyllda genom ett tredjepartsutlåtande enligt grundkravens avsnitt 3.<a href="#section-4.6.2-1" class="pilcrow">¶</a></p>
+<p id="section-4.6.2-2"><strong>6.2.2</strong> Federationsoperatören ska ta emot tredjepartsutlåtandet, dra slutsats om kravuppfyllnad i enlighet med grundkravens avsnitt 3.2 och agera på de iakttagelser som granskaren rapporterar. Konstaterade avvikelser ska hanteras enligt en av federationsoperatören godkänd åtgärdsplan.<a href="#section-4.6.2-2" class="pilcrow">¶</a></p>
+<p id="section-4.6.2-3"><em>Vägledning: Granskaren rapporterar iakttagelser; det är federationsoperatören som drar slutsatsen om huruvida grundkraven är uppfyllda (grundkravens avsnitt 3.2). Detta avsnitt beskriver hur federationsoperatören agerar på granskarens rapport och inte en parallell egen granskning av komponenten. Mottagande och löpande uppföljning av utlåtandet beskrivs vidare i avsnitt 9.4, och dokumentation av prövningen sker enligt avsnitt 7.</em><a href="#section-4.6.2-3" class="pilcrow">¶</a></p>
+</section>
+</div>
+<div id="avsnitt-6-3-operatorens-dokumentation-av-egna-verifieringar-av-federationsmedlemmar">
+<section id="section-4.6.3">
+          <h4 id="name-63-operatorens-dokumentatio">
+<a href="#name-63-operatorens-dokumentatio" class="section-name selfRef">6.3 Operatörens dokumentation av egna verifieringar av federationsmedlemmar</a>
+          </h4>
+<p id="section-4.6.3-1"><strong>6.3.1</strong> Anslutningsoperatören ska dokumentera sina verifieringar av federationsmedlemmar enligt <em>Tillämpningskrav vid anslutning av federationsmedlemmar</em> respektive <em>Registrering av protokollentiteter</em>. Ärendedokumentationen ska vara spårbar och tillgänglig för federationsoperatörens uppföljning.<a href="#section-4.6.3-1" class="pilcrow">¶</a></p>
+<p id="section-4.6.3-2"><em>Vägledning: Det grundläggande kravet på ärendedokumentation ställs i tillämpningskraven för anslutning respektive registrering. Det förtydligas här därför att federationsoperatörens stickprovsbaserade uppföljning (avsnitt 9.4) och utfästelsen i "Vad andra parter kan förutsätta" vilar på att sådan dokumentation faktiskt förs.</em><a href="#section-4.6.3-2" class="pilcrow">¶</a></p>
+</section>
+</div>
+<div id="avsnitt-6-4-verifiering-av-tillampning-av-anslutnings-och-registreringskraven">
+<section id="section-4.6.4">
+          <h4 id="name-64-verifiering-av-tillampni">
+<a href="#name-64-verifiering-av-tillampni" class="section-name selfRef">6.4 Verifiering av tillämpning av anslutnings- och registreringskraven</a>
+          </h4>
+<p id="section-4.6.4-1"><strong>6.4.1</strong> Federationsoperatören ska verifiera att anslutningsoperatören har dokumenterade processer för tillämpning av (a) <em>Tillämpningskrav vid anslutning av federationsmedlemmar</em>, samt (b) <em>Registrering av protokollentiteter</em>.<a href="#section-4.6.4-1" class="pilcrow">¶</a></p>
+<p id="section-4.6.4-2"><strong>6.4.2</strong> Verifiering enligt detta avsnitt ska genomföras vid anslutning av ny anslutningsoperatör samt vid fysisk revision enligt avsnitt 9.2.<a href="#section-4.6.4-2" class="pilcrow">¶</a></p>
+<p id="section-4.6.4-3"><em>Vägledning: Medan avsnitt 6.3 reglerar att operatören dokumenterar sina enskilda verifieringsärenden, verifierar detta avsnitt att operatören har processerna för tillämpning av regelverket på plats. Avvikelser ska dokumenteras och hanteras enligt en av federationsoperatören godkänd åtgärdsplan. Syftet är att säkerställa att operatören inte enbart har kännedom om regelverket utan att det faktiskt är implementerat i verksamheten.</em><a href="#section-4.6.4-3" class="pilcrow">¶</a></p>
+</section>
+</div>
+<div id="avsnitt-6-5-kontinuitet">
+<section id="section-4.6.5">
+          <h4 id="name-65-kontinuitet">
+<a href="#name-65-kontinuitet" class="section-name selfRef">6.5 Kontinuitet</a>
+          </h4>
+<p id="section-4.6.5-1"><strong>6.5.1</strong> Anslutningsoperatören ska ha en dokumenterad plan för verksamhetskontinuitet. Planen ska vara proportionell i förhållande till operatörens uppdragsomfattning och identifierade risker, och beskriva hur operatören upprätthåller spårbarhet, konfidentialitet och riktighet i verifieringar, beslut och dokumentation vid störningar.<a href="#section-4.6.5-1" class="pilcrow">¶</a></p>
+<p id="section-4.6.5-2"><em>Vägledning: Detta avser planen för att upprätthålla verksamheten vid en störning och är en annan plan än den avvecklingsplan för ett avslut av operatörskapet som krävs enligt avsnitt 10.1. Där en störning bedöms kunna övergå i permanent oförmåga att fullgöra uppdraget ska kontinuitetsplanen ha koppling till avvecklingsplanen (avsnitt 10.1). Federationsoperatören fastställer i sin riskbedömning vilka kriterier och bevismedel som ska tillämpas vid bedömning av verksamhetskontinuitet (se avsnitt 9).</em><a href="#section-4.6.5-2" class="pilcrow">¶</a></p>
+</section>
+</div>
+</section>
+</div>
+<div id="avsnitt-7-sparbarhet-och-dokumentation-av-federationsoperatorens-provning">
+<section id="section-4.7">
+        <h3 id="name-7-sparbarhet-och-dokumentat">
+<a href="#name-7-sparbarhet-och-dokumentat" class="section-name selfRef">7. Spårbarhet och dokumentation av federationsoperatörens prövning</a>
+        </h3>
+<p id="section-4.7-1"><strong>7.1</strong> Federationsoperatören ska dokumentera och spara de underlag och kontroller som ligger till grund för anslutningen av anslutningsoperatören enligt avsnitt 1–6, inklusive verifiering av juridisk person, behöriga roller och delegationer/fullmakter samt det tredjepartsutlåtande som styrker uppfyllnad av grundkraven (t.ex. registerutdrag, undertecknade beslut, fullmakter/delegationer, kreditupplysningar, signaturunderlag och tredjepartsutlåtande).<a href="#section-4.7-1" class="pilcrow">¶</a></p>
+<p id="section-4.7-2"><em>Vägledning: Dokumentationen ska vara tillräcklig för att tredje part, exempelvis ledningsaktören vid revision, ska kunna bedöma om kontrollerna genomförts korrekt.</em><a href="#section-4.7-2" class="pilcrow">¶</a></p>
+<p id="section-4.7-3"><strong>7.2</strong> Federationsoperatören ska föra protokoll/logg över utförda kontroller med uppgift om vem som utfört kontrollen, vad som kontrollerats, när kontrollen utförts, använda källor/metoder samt resultat/beslut.<a href="#section-4.7-3" class="pilcrow">¶</a></p>
+<p id="section-4.7-4"><em>Vägledning: Syftet är full spårbarhet. Protokollet ska kunna uppvisas vid begäran från ledningsaktören.</em><a href="#section-4.7-4" class="pilcrow">¶</a></p>
+<p id="section-4.7-5"><strong>7.3</strong> Om delegation används för verifiering ska delegationen vara skriftlig eller elektroniskt signerad, ange omfattning och vara tidsbegränsad eller tydligt reglerad.<a href="#section-4.7-5" class="pilcrow">¶</a></p>
+<p id="section-4.7-6"><em>Vägledning: Obegränsade delegationer utgör en risk. Federationsoperatören bör säkerställa att delegeringens omfattning matchar den roll den avser.</em><a href="#section-4.7-6" class="pilcrow">¶</a></p>
+<p id="section-4.7-7"><strong>7.4</strong> Om oberoende kanalbekräftelse används ska federationsoperatören dokumentera varför vald metod och kanal bedöms tillräcklig utifrån risk och tillförlitlighet.<a href="#section-4.7-7" class="pilcrow">¶</a></p>
+<p id="section-4.7-8"><em>Vägledning: Bedömningen ska göras i förhållande till ärendets karaktär och den risk som en felaktig tillhörighetsbedömning medför.</em><a href="#section-4.7-8" class="pilcrow">¶</a></p>
+<p id="section-4.7-9"><strong>7.5</strong> Resultat och protokoll från verifiering och kontroller enligt avsnitt 9 ska sparas.<a href="#section-4.7-9" class="pilcrow">¶</a></p>
+<p id="section-4.7-10"><strong>7.6</strong> Dokumentationen ska sparas så länge organisationen är anslutningsoperatör samt fem år därefter, eller enligt lagstadgade krav. Dokumentation avseende avvisning ska sparas i tre år.<a href="#section-4.7-10" class="pilcrow">¶</a></p>
+<p id="section-4.7-11"><em>Vägledning: Detta avsnitt avser federationsoperatörens dokumentation av sin egen prövning av operatören. Operatörens dokumentation av sina egna verifieringar av federationsmedlemmar regleras separat i avsnitt 6.3. Den längre tiden för att spara information jämfört med federationsmedlemmar motiveras av operatörens infrastrukturroll och behovet av revisionsspårbarhet.</em><a href="#section-4.7-11" class="pilcrow">¶</a></p>
+</section>
+</div>
+<div id="avsnitt-8-oberoende-kanalbekraftelse-metod">
+<section id="section-4.8">
+        <h3 id="name-8-oberoende-kanalbekraftels">
+<a href="#name-8-oberoende-kanalbekraftels" class="section-name selfRef">8. Oberoende kanalbekräftelse - metod</a>
+        </h3>
+<p id="section-4.8-1"><strong>8.1</strong> Federationsoperatören ska, baserat på riskanalys, fastställa och dokumentera vilka metoder för oberoende kanalbekräftelse som används och under vilka förutsättningar de bedöms tillräckliga.<a href="#section-4.8-1" class="pilcrow">¶</a></p>
+<p id="section-4.8-2"><em>Vägledning: Oberoende kanalbekräftelse kan användas för att uppfylla krav 1.4 om tillhörighetskontroll av beställare och kan även användas som kompletterande kontroll vid behörighetsstyrkning enligt avsnitt 4 när det bedöms motiverat. Exempel på metoder är fysisk post med aktiveringskod till organisationens registrerade adress, bekräftelse via officiell e-post kopplad till organisationens domän i kombination med publicerad verifiering på organisationens webbplats, samt bekräftelse via annan kontrollerad organisationskanal med motsvarande tillförlitlighet.</em><a href="#section-4.8-2" class="pilcrow">¶</a></p>
+</section>
+</div>
+<div id="avsnitt-9-livscykelhantering-verifiering-och-kontroll-over-tid">
+<section id="section-4.9">
+        <h3 id="name-9-livscykelhantering-verifi">
+<a href="#name-9-livscykelhantering-verifi" class="section-name selfRef">9. Livscykelhantering - verifiering och kontroll över tid</a>
+        </h3>
+<p id="section-4.9-1"><em>För att säkerställa att en anslutningsoperatörs förutsättningar för uppdraget förblir korrekta och uppfyllda över tid ska federationsoperatören tillämpa en kombination av periodisk re-verifiering, fysisk revision, händelsestyrd uppföljning, uppföljning av tredjepartsutlåtande och kontinuerlig övervakning. Re-verifiering ska i tillämpliga delar omfatta samma verifieringsobjekt och kontrollpunkter som vid anslutning enligt avsnitt 1–6. Resultat ska dokumenteras enligt avsnitt 7.</em><a href="#section-4.9-1" class="pilcrow">¶</a></p>
+<div id="avsnitt-9-1-periodisk-re-verifiering-av-organisationsuppgifter">
+<section id="section-4.9.1">
+          <h4 id="name-91-periodisk-re-verifiering">
+<a href="#name-91-periodisk-re-verifiering" class="section-name selfRef">9.1 Periodisk re-verifiering av organisationsuppgifter</a>
+          </h4>
+<p id="section-4.9.1-1"><strong>9.1.1</strong> Federationsoperatören ska re-verifiera anslutningsoperatörens anslutning minst en gång per år. Re-verifieringen ska minst omfatta (a) kontroll av organisationsstatus mot nationellt myndighetsregister, (b) kontroll av verkligt huvudmannaskap och eventuella ägarförändringar, (c) kontroll av F-skatteregistrering (eller motsvarande för organisation i annan EU/EES-stat) och finansiell ställning utifrån tillgänglig information, (d) bekräftelse av att utsedda behöriga roller är aktuella och nåbara, samt (e) genomgång av eventuella avvikelser eller incidenter sedan senaste verifiering.<a href="#section-4.9.1-1" class="pilcrow">¶</a></p>
+<p id="section-4.9.1-2"><em>Vägledning: Syftet är att säkerställa att organisationsidentiteten, behörighetsförhållandena och de behöriga rollerna förblir korrekta över tid. Re-verifieringen ska dokumenteras enligt avsnitt 7.</em><a href="#section-4.9.1-2" class="pilcrow">¶</a></p>
+</section>
+</div>
+<div id="avsnitt-9-2-fysisk-revision">
+<section id="section-4.9.2">
+          <h4 id="name-92-fysisk-revision">
+<a href="#name-92-fysisk-revision" class="section-name selfRef">9.2 Fysisk revision</a>
+          </h4>
+<p id="section-4.9.2-1"><strong>9.2.1</strong> Utöver den periodiska re-verifieringen kan federationsoperatören genomföra fysisk revision hos anslutningsoperatören (a) som en del av den löpande tillsynen, samt (b) vid händelsestyrd re-verifiering enligt avsnitt 9.3, om federationsoperatören bedömer att situationen motiverar det.<a href="#section-4.9.2-1" class="pilcrow">¶</a></p>
+<p id="section-4.9.2-2"><strong>9.2.2</strong> Fysisk revision ska minst omfatta de delar av avsnitt 6 som lämpar sig för granskning på plats: operatörens dokumentation av egna verifieringar (6.3), tillämpning av anslutnings- och registreringskraven (6.4) samt kontinuitet (6.5).<a href="#section-4.9.2-2" class="pilcrow">¶</a></p>
+<p id="section-4.9.2-3"><em>Vägledning: Informationssäkerhetsarbetet (6.1) verifieras via dokumentation och uppfyllnaden av grundkraven (6.2) via tredjepartsutlåtandet (se avsnitt 9.4); dessa är därför inte primärt föremål för fysisk revision.</em><a href="#section-4.9.2-3" class="pilcrow">¶</a></p>
+<p id="section-4.9.2-4"><strong>9.2.3</strong> Federationsoperatören ska i förväg kommunicera revisionsplan och syfte till anslutningsoperatören. Anslutningsoperatören är skyldig att medverka och ge federationsoperatörens revisorer tillgång till relevanta lokaler, personal och dokumentation.<a href="#section-4.9.2-4" class="pilcrow">¶</a></p>
+<p id="section-4.9.2-5"><strong>9.2.4</strong> Revisionen ska dokumenteras i ett revisionsprotokoll. Konstaterade avvikelser ska åtgärdas enligt en av federationsoperatören godkänd åtgärdsplan.<a href="#section-4.9.2-5" class="pilcrow">¶</a></p>
+</section>
+</div>
+<div id="avsnitt-9-3-handelsestyrd-re-verifiering">
+<section id="section-4.9.3">
+          <h4 id="name-93-handelsestyrd-re-verifie">
+<a href="#name-93-handelsestyrd-re-verifie" class="section-name selfRef">9.3 Händelsestyrd re-verifiering</a>
+          </h4>
+<p id="section-4.9.3-1"><strong>9.3.1</strong> Omgående re-verifiering ska initieras vid incidenter eller händelser som kan påverka tillförlitligheten till anslutningsoperatörens organisation eller uppdragsförmåga.<a href="#section-4.9.3-1" class="pilcrow">¶</a></p>
+<p id="section-4.9.3-2"><em>Vägledning: Händelserna är avgränsade till sådant som påverkar en förutsättning för anslutningen: att organisationen finns, har förmåga att fullgöra uppdraget, kontrolleras av samma aktör och att dess verifieringar går att lita på. Ändring i styrelse, ledning eller firmateckning föranleder inte re-verifiering.</em><a href="#section-4.9.3-2" class="pilcrow">¶</a></p>
+<p id="section-4.9.3-3"><em>Re-verifieringen avgränsas till det som händelsen berör. Omgående innebär att re-verifieringen påbörjas så snart händelsen blivit känd, med en prioritet som står i proportion till händelsens art och risk. Avgörande är om händelsen kan innebära att felaktiga uppgifter redan förmedlas i federationen. Det kan vara fallet vid indikationer på att handlingar eller uppgifter som legat till grund för verifiering är falska eller förfalskade, eller vid incidenter som rör anslutningstjänsten eller dess nyckelmaterial. Sådana händelser ska föranleda att behovet av tillfälliga begränsningar enligt 9.5.1 bedöms utan att invänta re-verifieringen.</em> <em>Händelser som rör organisationens status, ägande eller finansiella ställning påverkar normalt inte uppgifter som redan förmedlas. De kan ändå behöva hanteras med hög prioritet om de innebär att anslutningstjänstens drift eller kontrollen över den kan upphöra, till exempel vid beslut om konkurs, eftersom anslutna federationsmedlemmar då behöver tid att byta anslutningsoperatör.</em><a href="#section-4.9.3-3" class="pilcrow">¶</a></p>
+<p id="section-4.9.3-4"><strong>9.3.2</strong> Federationsoperatören bör, där möjligt, upprätta automatisk övervakning mot officiella register eller notifieringstjänster. Om automatisk övervakning inte är möjlig ska motsvarande informationsinhämtning ske genom andra rutiner med dokumenterad riskbedömning.<a href="#section-4.9.3-4" class="pilcrow">¶</a></p>
+</section>
+</div>
+<div id="avsnitt-9-4-uppfoljning-av-tredjepartsutlatande">
+<section id="section-4.9.4">
+          <h4 id="name-94-uppfoljning-av-tredjepar">
+<a href="#name-94-uppfoljning-av-tredjepar" class="section-name selfRef">9.4 Uppföljning av tredjepartsutlåtande</a>
+          </h4>
+<p id="section-4.9.4-1"><strong>9.4.1</strong> Federationsoperatören ska löpande följa upp att tredjepartsutlåtandet (avsnitt 6.2) är aktuellt och att grundkraven fortsatt uppfylls.<a href="#section-4.9.4-1" class="pilcrow">¶</a></p>
+<p id="section-4.9.4-2"><strong>9.4.2</strong> Federationsoperatören ska genomföra stickprovsbaserad uppföljning av anslutningsoperatörens ärendedokumentation enligt avsnitt 6.3, för att kontrollera att operatörens verifieringar av federationsmedlemmar i praktiken stämmer överens med tillämpningskraven och med det som utlåtandet förutsätter.<a href="#section-4.9.4-2" class="pilcrow">¶</a></p>
+<p id="section-4.9.4-3"><strong>9.4.3</strong> Tredjepartsutlåtandet ska förnyas minst var 24:e månad. Federationsoperatören ska säkerställa att ett förnyat utlåtande tas emot och bedöms inom förnyelsecykeln.<a href="#section-4.9.4-3" class="pilcrow">¶</a></p>
+<p id="section-4.9.4-4"><em>Vägledning: Förnyelsecykeln (24 månader) är samordnad med den obligatoriska fysiska revisionen (avsnitt 9.2, minst vartannat år) och kan med fördel planeras tillsammans med denna. Avvikelser som framkommer vid uppföljningen hanteras enligt avsnitt 9.5.</em><a href="#section-4.9.4-4" class="pilcrow">¶</a></p>
+</section>
+</div>
+<div id="avsnitt-9-5-incidenthantering-och-atgardstrappor">
+<section id="section-4.9.5">
+          <h4 id="name-95-incidenthantering-och-at">
+<a href="#name-95-incidenthantering-och-at" class="section-name selfRef">9.5 Incidenthantering och åtgärdstrappor</a>
+          </h4>
+<p id="section-4.9.5-1"><strong>9.5.1</strong> Vid upptäckt av att en anslutningsoperatör inte kan re-verifieras, eller att allvarliga brister konstateras, ska federationsoperatören<a href="#section-4.9.5-1" class="pilcrow">¶</a></p>
+<ul class="compact">
+<li class="compact" id="section-4.9.5-2.1">(a) omedelbart initiera förnyad verifiering och bedöma behovet av tillfälliga begränsningar i operatörens uppdrag (t.ex. begränsat mandat eller pausad möjlighet att godkänna nya federationsmedlemmar),<a href="#section-4.9.5-2.1" class="pilcrow">¶</a>
+</li>
+            <li class="compact" id="section-4.9.5-2.2">(b) informera berörda parter och federationsmedlemmar enligt avtal och sekretessregler, i den mån det är möjligt utan att försämra möjligheterna att kontrollera efterlevnad,<a href="#section-4.9.5-2.2" class="pilcrow">¶</a>
+</li>
+            <li class="compact" id="section-4.9.5-2.3">(c) vid behov aktivera kontinuitetsplanen enligt avsnitt 10.2, samt<a href="#section-4.9.5-2.3" class="pilcrow">¶</a>
+</li>
+            <li class="compact" id="section-4.9.5-2.4">(d) genomföra åtgärd baserat på utredningens resultat.<a href="#section-4.9.5-2.4" class="pilcrow">¶</a>
+</li>
+          </ul>
+<p id="section-4.9.5-3"><em>Vägledning: Åtgärder kan innefatta karantän, begränsad åtkomst, återkallelse av operatörsmandat eller andra åtgärder som federationsoperatören beslutar om utifrån utredningens resultat.</em><a href="#section-4.9.5-3" class="pilcrow">¶</a></p>
+</section>
+</div>
+</section>
+</div>
+<div id="avsnitt-10-avveckling-overlatelse-och-exit-hantering">
+<section id="section-4.10">
+        <h3 id="name-10-avveckling-overlatelse-o">
+<a href="#name-10-avveckling-overlatelse-o" class="section-name selfRef">10. Avveckling, överlåtelse och exit-hantering</a>
+        </h3>
+<div id="avsnitt-10-1-krav-pa-plan-for-kontrollerad-avveckling">
+<section id="section-4.10.1">
+          <h4 id="name-101-krav-pa-plan-for-kontro">
+<a href="#name-101-krav-pa-plan-for-kontro" class="section-name selfRef">10.1 Krav på plan för kontrollerad avveckling</a>
+          </h4>
+<p id="section-4.10.1-1"><strong>10.1.1</strong> Anslutningsoperatören ska, som villkor för operatörsavtalet, upprätta och underhålla en dokumenterad plan för kontrollerad avveckling av sitt operatörskap. Planen ska begränsa störningar för anslutna federationsmedlemmars verksamhet vid ett upphörande av operatörskapet, oavsett om avslut sker planerat eller på grund av bristande efterlevnad.<a href="#section-4.10.1-1" class="pilcrow">¶</a></p>
+<p id="section-4.10.1-2"><strong>10.1.2</strong> Avvecklingsplanen ska minst beskriva<a href="#section-4.10.1-2" class="pilcrow">¶</a></p>
+<ul class="compact">
+<li class="compact" id="section-4.10.1-3.1">(a) hur pågående anslutningsärenden hanteras vid upphörande,<a href="#section-4.10.1-3.1" class="pilcrow">¶</a>
+</li>
+            <li class="compact" id="section-4.10.1-3.2">(b) hur anslutna federationsmedlemmar informeras och ges möjlighet att byta till annan anslutningsoperatör enligt 10.2.2,<a href="#section-4.10.1-3.2" class="pilcrow">¶</a>
+</li>
+            <li class="compact" id="section-4.10.1-3.3">(c) tidplan och ansvarsfördelning för avvecklingens olika faser, samt<a href="#section-4.10.1-3.3" class="pilcrow">¶</a>
+</li>
+            <li class="compact" id="section-4.10.1-3.4">(d) hur sekretess och dataskydd upprätthålls under avvecklingsprocessen.<a href="#section-4.10.1-3.4" class="pilcrow">¶</a>
+</li>
+          </ul>
+<p id="section-4.10.1-4"><strong>10.1.3</strong> Federationsoperatören ska godkänna avvecklingsplanen vid anslutningsoperatörens anslutning och vid varje väsentlig revidering. Planen ska hållas aktuell och uppdateras vid väsentliga förändringar i operatörens organisation eller uppdragets omfattning.<a href="#section-4.10.1-4" class="pilcrow">¶</a></p>
+</section>
+</div>
+<div id="avsnitt-10-2-medlemskontinuitet-vid-avslut-av-operatorskap">
+<section id="section-4.10.2">
+          <h4 id="name-102-medlemskontinuitet-vid-">
+<a href="#name-102-medlemskontinuitet-vid-" class="section-name selfRef">10.2 Medlemskontinuitet vid avslut av operatörskap</a>
+          </h4>
+<p id="section-4.10.2-1"><strong>10.2.1</strong> Federationsoperatören ska ha en kontinuitetsplan som syftar till att begränsa avbrott för anslutna federationsmedlemmar när ett operatörskap upphör. Planen ska minst beskriva<a href="#section-4.10.2-1" class="pilcrow">¶</a></p>
+<ul class="compact">
+<li class="compact" id="section-4.10.2-2.1">(a) hur berörda federationsmedlemmar identifieras och informeras,<a href="#section-4.10.2-2.1" class="pilcrow">¶</a>
+</li>
+            <li class="compact" id="section-4.10.2-2.2">(b) under vilka förutsättningar anslutningstjänsten behålls i tillitskedjan under en övergångsperiod, samt<a href="#section-4.10.2-2.2" class="pilcrow">¶</a>
+</li>
+            <li class="compact" id="section-4.10.2-2.3">(c) hur byte till annan anslutningsoperatör underlättas.<a href="#section-4.10.2-2.3" class="pilcrow">¶</a>
+</li>
+          </ul>
+<p id="section-4.10.2-3"><strong>10.2.2</strong> Anslutningsoperatören ska under övergångsperioden<a href="#section-4.10.2-3" class="pilcrow">¶</a></p>
+<ul class="compact">
+<li class="compact" id="section-4.10.2-4.1">(a) upprätthålla befintliga registreringar, inklusive nödvändiga uppdateringar, men inte registrera nya protokollentiteter, samt<a href="#section-4.10.2-4.1" class="pilcrow">¶</a>
+</li>
+            <li class="compact" id="section-4.10.2-4.2">(b) på begäran av en ansluten federationsmedlem lämna ut registrerade uppgifter och underlag som avser medlemmen, i ett strukturerat format.<a href="#section-4.10.2-4.2" class="pilcrow">¶</a>
+</li>
+          </ul>
+<p id="section-4.10.2-5"><em>Vägledning: Kontinuiteten bygger på att anslutningstjänsten behålls i tillitskedjan under en övergångsperiod och att medlemmarna registreras hos en annan anslutningsoperatör. Vid misstänkt kompromettering av anslutningstjänsten går tillförlitligheten före kontinuiteten. Närmare villkor, till exempel övergångsperiodens längd, kan anges i federationsregelverket för respektive federationskontext.</em><a href="#section-4.10.2-5" class="pilcrow">¶</a></p>
+</section>
+</div>
+<div id="avsnitt-10-3-uttrade-ur-tillitskedjan">
+<section id="section-4.10.3">
+          <h4 id="name-103-uttrade-ur-tillitskedja">
+<a href="#name-103-uttrade-ur-tillitskedja" class="section-name selfRef">10.3 Utträde ur tillitskedjan</a>
+          </h4>
+<p id="section-4.10.3-1"><strong>10.3.1</strong> Anslutningsoperatören ska redovisa för federationsoperatören att avvecklingen genomförts enligt avvecklingsplanen.<a href="#section-4.10.3-1" class="pilcrow">¶</a></p>
+<p id="section-4.10.3-2"><strong>10.3.2</strong> Federationsoperatören tar bort anslutningstjänsten ur tillitskedjan när övergångsperioden löpt ut, eller omedelbart om anslutningstjänsten bedöms vara komprometterad.<a href="#section-4.10.3-2" class="pilcrow">¶</a></p>
+</section>
+</div>
+</section>
+</div>
+<div id="avsnitt-11-dokumentation-av-process-och-rutin">
+<section id="section-4.11">
+        <h3 id="name-11-dokumentation-av-process">
+<a href="#name-11-dokumentation-av-process" class="section-name selfRef">11. Dokumentation av process och rutin</a>
+        </h3>
+<p id="section-4.11-1"><strong>11.1</strong> Federationsoperatören ska ha skriftlig dokumentation som beskriver process och rutin för hur kraven i detta dokument tillämpas. Dokumentationen ska inkludera operatörens riskbedömning och motivering av valda verifieringsmetoder, inklusive kriterier för oberoende kanalbekräftelse och för när kompletterande kontroller krävs.<a href="#section-4.11-1" class="pilcrow">¶</a></p>
+</section>
+</div>
 </section>
 </div>
 <div id="authors-addresses">

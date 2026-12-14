@@ -1,10 +1,10 @@
 %%%
-title = "Tillämpningskrav och vägledning för verifiering av visningsnamn – version 0.8 – platshållare"
+title = "Tillämpningskrav och vägledning för verifiering av visningsnamn – version 0.8"
 abbrev = "sib-ramverk-verifiering-visningsnamn"
 ipr = "none"
 workgroup = ""
 keyword = ["federationsramverk", "samordnad identitet och behörighet"]
-date = 2026-12-07T00:00:00Z
+date = 2026-12-14T00:00:00Z
 
 [seriesInfo]
 name = "Internet-Draft"
@@ -18,30 +18,58 @@ fullname = "Johan Tjäder"
 organization = "Myndigheten för digital förvaltning (Digg)"
 %%%
 
-.# Sammanfattning
+.# Status
 
-Det här är en platshållare för Tillämpningskrav och vägledning för verifiering av visningsnamn i Federationsramverket, version 0.8 (pilotversion). Platshållaren beskriver vad dokumentet innehåller. Den återger inte dokumentets text och är inte normerande.
+**Status:** v. 0.8 "pilotversion"
 
-.# Diarienummer
-
-\<ÅÅÅÅ-nnnn\>
+* [Syfte och tillämpning](#avsnitt-syfte-och-tillampning)
+* [Vad andra parter kan förutsätta](#avsnitt-vad-andra-parter-kan-forutsatta)
+* [Krav och vägledning](#avsnitt-krav-och-vagledning)
+  * [1. Krav för verifiering av visningsnamn](#avsnitt-1-krav-for-verifiering-av-visningsnamn)
 
 {mainmatter}
 
-# Vad dokumentet innehåller {#innehall}
+{numbered="false" #avsnitt-syfte-och-tillampning}
+# Syfte och tillämpning
 
-Dokumentet anger krav och vägledning för hur anslutningsoperatören verifierar visningsnamn som publiceras i federationen. Syftet är att visningsnamnet har en tydlig koppling till den organisation, tjänst eller tekniska komponent som registreringen avser, och att det inte är vilseledande eller missvisande. Dokumentet beskriver vad andra parter kan förutsätta om ett visningsnamn som är registrerat enligt kraven.
+Syftet med dessa tillämpningskrav är att säkerställa att visningsnamn som publiceras i federationen har en tydlig koppling till den organisation, tjänst eller tekniska komponent som registreringen avser, och inte är vilseledande eller missvisande.
 
-Kraven och vägledningen omfattar kontroll av att den registrerande organisationen använder eller ansvarar för visningsnamnet, och kontroll av att visningsnamnet inte uppenbart riskerar att vilseleda eller förväxlas.
+{numbered="false" #avsnitt-vad-andra-parter-kan-forutsatta}
+# Vad andra parter kan förutsätta
 
-# Vem dokumentet riktar sig till {#malgrupp}
+Registrering enligt dessa krav innebär att anslutningsoperatören intygar att:
 
-Dokumentet beskriver anslutningsoperatörens kontroller vid registrering. Det berör också federationsmedlemmar som registrerar visningsnamn.
+1. visningsnamnet har verifierats av en anslutningsoperatör,
+2. visningsnamnet är kopplat till registrerad organisation och teknisk komponent,
+3. visningsnamnet inte uppenbart har bedömts vara vilseledande eller missvisande.
+4. metadata ska innehålla en referens till registreringspolicy-URI:xxxxxx
 
-# Hur dokumentet hänger ihop med övriga delar {#sammanhang}
+{numbered="false" #avsnitt-krav-och-vagledning}
+# Krav och vägledning
 
-Dokumentet är ett kravdokument i federationsramverket, under rubrikerna Krav på federationsroller och Registrering av protokollentiteter. Under samma rubrik finns [Tillämpningskrav och vägledning för verifiering av organisationskoppling](https://diggsweden.github.io/sib-federation-framework/0.8/sib-ramverk-verifiering-organisationskoppling.html) och [Tillämpningskrav och vägledning för verifiering av uppgiftslämnare](https://diggsweden.github.io/sib-federation-framework/0.8/sib-ramverk-verifiering-uppgiftslamnare.html).
+{numbered="false" #avsnitt-1-krav-for-verifiering-av-visningsnamn}
+## 1\. Krav för verifiering av visningsnamn
 
-Om bestämmelser i ramverkets dokument är motstridiga gäller en tolkningsordning: huvuddokumentet går före bilagorna, och bilagorna går före kravdokumenten. Tolkningsordningen framgår av avsnitt 4.3 i [huvuddokumentet](https://diggsweden.github.io/sib-federation-framework/0.8/sib-ramverk.html).
+För att registrera ett verifierat visningsnamn ska anslutningsoperatören utföra nedanstående verifieringar. Om kraven inte kan verifieras ska anslutningsoperatören begära komplettering eller neka registrering av visningsnamnet.
+
+**1.1** verifiera att den registrerande organisationen använder eller ansvarar för det aktuella visningsnamnet.
+
+*Vägledning: Kontrollen ska säkerställa att visningsnamnet har en tydlig koppling till den organisation eller komponent som registreringen avser.*
+
+*Om en teknisk komponent driftas eller förvaltas av en leverantör på uppdrag av en annan organisation, får visningsnamnet avse uppdragsgivaren, tjänsten eller komponenten, förutsatt att uppdraget och ansvarsförhållandet kan styrkas.*
+
+*Godtagbara underlag kan exempelvis visa att visningsnamnet är:*
+
+1. *organisationsnamn registrerat av federationsmedlem eller bolag inom samma koncern,*
+2. *varumärkesnamn registrerat av federationsmedlem eller bolag inom samma koncern,*
+3. *namn som organisationen använder utåt i kommunikation,*
+4. *etablerat tjänstenamn, systemnamn eller produktnamn som används av federationsmedlemmen,*
+5. *annat namn som organisationen kan visa att den använder eller ansvarar för.*
+
+**1.2** verifiera att visningsnamnet inte uppenbart riskerar att vilseleda eller förväxlas.
+
+*Vägledning: Kontrollen ska säkerställa att visningsnamnet inte uppenbart ger fel bild av vilken organisation, tjänst, funktion eller teknisk komponent som komponenten representerar.*
+
+*Bedömningen ska omfatta hela federationsinfrastrukturen, vilket innebär att visningsnamnet vid användning i flera federationskontexter ska vara tydligt särskiljande.*
 
 {backmatter}

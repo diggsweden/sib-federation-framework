@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta content="Common,Latin" name="scripts">
 <meta content="initial-scale=1.0" name="viewport">
-<title>Grundläggande krav på federationsinfrastrukturtjänster – version 0.8 – platshållare</title>
+<title>Grundläggande krav på federationsinfrastrukturtjänster – version 0.8</title>
 <meta content="Johan Tjäder" name="author">
 <meta content="xml2rfc 3.16.0" name="generator">
 <meta content="federationsramverk" name="keyword">
-<meta content="samordnad identitet och beh&#246;righet" name="keyword">
+<meta content="samordnad identitet och behörighet" name="keyword">
 <meta content="sib-ramverk-krav-federationsinfrastrukturtjanster" name="ietf.draft">
 <!-- Generator version information:
   xml2rfc 3.16.0
@@ -28,7 +28,7 @@
     six 1.16.0
     wcwidth 0.2.6
 -->
-<link href="./sib-ramverk-krav-federationsinfrastrukturtjanster.xml" rel="alternate" type="application/rfc+xml">
+<link href="sib-ramverk-krav-federationsinfrastrukturtjanster.xml" rel="alternate" type="application/rfc+xml">
 <link href="#copyright" rel="license">
 <style type="text/css">/*
 
@@ -1216,7 +1216,7 @@ li > p:last-of-type:only-child {
 <dl id="identifiers">
 <dt class="label-published">Publicerad:</dt>
 <dd class="published">
-<time datetime="2026-12-07" class="published">7 december 2026</time>
+<time datetime="2026-12-14" class="published">14 december 2026</time>
     </dd>
 <dt class="label-authors">Författare:</dt>
 <dd class="authors">
@@ -1227,18 +1227,74 @@ li > p:last-of-type:only-child {
 </dd>
 </dl>
 </div>
-<h1 id="title">Grundläggande krav på federationsinfrastrukturtjänster – version 0.8 – platshållare</h1>
+<h1 id="title">Grundläggande krav på federationsinfrastrukturtjänster – version 0.8</h1>
 <section class="note" id="section-note.1">
-      <h2 id="name-sammanfattning">
-<a href="#name-sammanfattning" class="section-name selfRef">Sammanfattning</a>
-      </h2>
-<p id="section-note.1-1">Det här är en platshållare för Grundläggande krav på federationsinfrastrukturtjänster i Federationsramverket, version 0.8 (pilotversion). Platshållaren beskriver vad dokumentet innehåller. Den återger inte dokumentets text och är inte normerande.<a href="#section-note.1-1" class="pilcrow">¶</a></p>
-</section>
-<section class="note" id="section-note.2">
-      <h2 id="name-diarienummer">
-<a href="#name-diarienummer" class="section-name selfRef">Diarienummer</a>
-      </h2>
-<p id="section-note.2-1">&lt;ÅÅÅÅ-nnnn&gt;<a href="#section-note.2-1" class="pilcrow">¶</a></p>
+<p id="section-note.1-1"><strong>Status:</strong> v. 0.8 "pilotversion"<a href="#section-note.1-1" class="pilcrow">¶</a></p>
+<p id="section-note.1-2">I denna bilaga:<a href="#section-note.1-2" class="pilcrow">¶</a></p>
+<ul class="compact note">
+<li class="compact note" id="section-note.1-3.1">
+          <p id="section-note.1-3.1.1"><a href="#avsnitt-1-bakgrund-och-inriktning">1. Bakgrund och inriktning</a><a href="#section-note.1-3.1.1" class="pilcrow">¶</a></p>
+<ul class="compact note">
+<li class="compact note" id="section-note.1-3.1.2.1">
+              <a href="#avsnitt-1-1-vad-detta-dokument-ar">1.1 Vad detta dokument är</a><a href="#section-note.1-3.1.2.1" class="pilcrow">¶</a>
+</li>
+            <li class="compact note" id="section-note.1-3.1.2.2">
+              <a href="#avsnitt-1-2-relation-till-anslutnings-och-registreringskrav">1.2 Relation till anslutnings- och registreringskrav</a><a href="#section-note.1-3.1.2.2" class="pilcrow">¶</a>
+</li>
+            <li class="compact note" id="section-note.1-3.1.2.3">
+              <a href="#avsnitt-1-3-granskningsprinciper">1.3 Granskningsprinciper</a><a href="#section-note.1-3.1.2.3" class="pilcrow">¶</a>
+</li>
+          </ul>
+</li>
+        <li class="compact note" id="section-note.1-3.2">
+          <p id="section-note.1-3.2.1"><a href="#avsnitt-2-krav">2. Krav</a><a href="#section-note.1-3.2.1" class="pilcrow">¶</a></p>
+<ul class="compact note">
+<li class="compact note" id="section-note.1-3.2.2.1">
+              <a href="#avsnitt-betrodda-roller-och-behorigheter">Betrodda roller och behörigheter</a><a href="#section-note.1-3.2.2.1" class="pilcrow">¶</a>
+</li>
+            <li class="compact note" id="section-note.1-3.2.2.2">
+              <a href="#avsnitt-kryptografiskt-nyckelmaterial">Kryptografiskt nyckelmaterial</a><a href="#section-note.1-3.2.2.2" class="pilcrow">¶</a>
+</li>
+            <li class="compact note" id="section-note.1-3.2.2.3">
+              <a href="#avsnitt-drift-och-skydd">Drift och skydd</a><a href="#section-note.1-3.2.2.3" class="pilcrow">¶</a>
+</li>
+            <li class="compact note" id="section-note.1-3.2.2.4">
+              <a href="#avsnitt-teknisk-sparbarhet">Teknisk spårbarhet</a><a href="#section-note.1-3.2.2.4" class="pilcrow">¶</a>
+</li>
+            <li class="compact note" id="section-note.1-3.2.2.5">
+              <a href="#avsnitt-federationsstruktur">Federationsstruktur</a><a href="#section-note.1-3.2.2.5" class="pilcrow">¶</a>
+</li>
+          </ul>
+</li>
+        <li class="compact note" id="section-note.1-3.3">
+          <p id="section-note.1-3.3.1"><a href="#avsnitt-3-granskning-och-uppfoljning">3. Granskning och uppföljning</a><a href="#section-note.1-3.3.1" class="pilcrow">¶</a></p>
+<ul class="compact note">
+<li class="compact note" id="section-note.1-3.3.2.1">
+              <a href="#avsnitt-3-1-krav-pa-granskare">3.1 Krav på granskare</a><a href="#section-note.1-3.3.2.1" class="pilcrow">¶</a>
+</li>
+            <li class="compact note" id="section-note.1-3.3.2.2">
+              <a href="#avsnitt-3-2-utlatandets-form">3.2 Utlåtandets form</a><a href="#section-note.1-3.3.2.2" class="pilcrow">¶</a>
+</li>
+            <li class="compact note" id="section-note.1-3.3.2.3">
+              <a href="#avsnitt-3-3-tidpunkt-for-granskning">3.3 Tidpunkt för granskning</a><a href="#section-note.1-3.3.2.3" class="pilcrow">¶</a>
+</li>
+            <li class="compact note" id="section-note.1-3.3.2.4">
+              <a href="#avsnitt-3-4-stickprovsbaserad-uppfoljning">3.4 Stickprovsbaserad uppföljning</a><a href="#section-note.1-3.3.2.4" class="pilcrow">¶</a>
+</li>
+          </ul>
+</li>
+        <li class="compact note" id="section-note.1-3.4">
+          <p id="section-note.1-3.4.1"><a href="#avsnitt-4-avgransningar">4. Avgränsningar</a><a href="#section-note.1-3.4.1" class="pilcrow">¶</a></p>
+<ul class="compact note">
+<li class="compact note" id="section-note.1-3.4.2.1">
+              <a href="#avsnitt-4-1-vad-som-regleras-i-tillampningskraven-inte-i-detta-dokument">4.1 Vad som regleras i tillämpningskraven, inte i detta dokument</a><a href="#section-note.1-3.4.2.1" class="pilcrow">¶</a>
+</li>
+            <li class="compact note" id="section-note.1-3.4.2.2">
+              <a href="#avsnitt-4-2-vad-som-regleras-i-annan-ordning">4.2 Vad som regleras i annan ordning</a><a href="#section-note.1-3.4.2.2" class="pilcrow">¶</a>
+</li>
+          </ul>
+</li>
+      </ul>
 </section>
 <div id="toc">
 <section id="section-toc.1">
@@ -1247,46 +1303,447 @@ li > p:last-of-type:only-child {
         </h2>
 <nav class="toc"><ul class="compact toc ulBare ulEmpty">
 <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.1">
-            <p id="section-toc.1-1.1.1" class="keepWithNext"><a href="#section-1" class="auto internal xref">1</a>.  <a href="#name-vad-dokumentet-inneh229ller" class="internal xref">Vad dokumentet inneh&#229;ller</a></p>
+            <p id="section-toc.1-1.1.1"><a href="#section-1" class="auto internal xref"></a><a href="#name-1-bakgrund-och-inriktning" class="internal xref">1. Bakgrund och inriktning</a></p>
+<ul class="compact toc ulBare ulEmpty">
+<li class="compact toc ulBare ulEmpty" id="section-toc.1-1.1.2.1">
+                <p id="section-toc.1-1.1.2.1.1" class="keepWithNext"><a href="#section-1.1" class="auto internal xref"></a><a href="#name-11-vad-detta-dokument-ar" class="internal xref">1.1 Vad detta dokument är</a></p>
+</li>
+              <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.1.2.2">
+                <p id="section-toc.1-1.1.2.2.1" class="keepWithNext"><a href="#section-1.2" class="auto internal xref"></a><a href="#name-12-relation-till-anslutning" class="internal xref">1.2 Relation till anslutnings- och registreringskrav</a></p>
+</li>
+              <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.1.2.3">
+                <p id="section-toc.1-1.1.2.3.1" class="keepWithNext"><a href="#section-1.3" class="auto internal xref"></a><a href="#name-13-granskningsprinciper" class="internal xref">1.3 Granskningsprinciper</a></p>
+</li>
+            </ul>
 </li>
           <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.2">
-            <p id="section-toc.1-1.2.1" class="keepWithNext"><a href="#section-2" class="auto internal xref">2</a>.  <a href="#name-vem-dokumentet-riktar-sig-t" class="internal xref">Vem dokumentet riktar sig till</a></p>
+            <p id="section-toc.1-1.2.1"><a href="#section-2" class="auto internal xref"></a><a href="#name-2-krav" class="internal xref">2. Krav</a></p>
+<ul class="compact toc ulBare ulEmpty">
+<li class="compact toc ulBare ulEmpty" id="section-toc.1-1.2.2.1">
+                <p id="section-toc.1-1.2.2.1.1"><a href="#section-2.1" class="auto internal xref"></a><a href="#name-betrodda-roller-och-behorig" class="internal xref">Betrodda roller och behörigheter</a></p>
+</li>
+              <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.2.2.2">
+                <p id="section-toc.1-1.2.2.2.1"><a href="#section-2.2" class="auto internal xref"></a><a href="#name-kryptografiskt-nyckelmateri" class="internal xref">Kryptografiskt nyckelmaterial</a></p>
+</li>
+              <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.2.2.3">
+                <p id="section-toc.1-1.2.2.3.1"><a href="#section-2.3" class="auto internal xref"></a><a href="#name-drift-och-skydd" class="internal xref">Drift och skydd</a></p>
+</li>
+              <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.2.2.4">
+                <p id="section-toc.1-1.2.2.4.1"><a href="#section-2.4" class="auto internal xref"></a><a href="#name-teknisk-sparbarhet" class="internal xref">Teknisk spårbarhet</a></p>
+</li>
+              <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.2.2.5">
+                <p id="section-toc.1-1.2.2.5.1"><a href="#section-2.5" class="auto internal xref"></a><a href="#name-federationsstruktur" class="internal xref">Federationsstruktur</a></p>
+</li>
+            </ul>
 </li>
           <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.3">
-            <p id="section-toc.1-1.3.1" class="keepWithNext"><a href="#section-3" class="auto internal xref">3</a>.  <a href="#name-hur-dokumentet-h228nger-iho" class="internal xref">Hur dokumentet h&#228;nger ihop med &#246;vriga delar</a></p>
+            <p id="section-toc.1-1.3.1"><a href="#section-3" class="auto internal xref"></a><a href="#name-3-granskning-och-uppfoljnin" class="internal xref">3. Granskning och uppföljning</a></p>
+<ul class="compact toc ulBare ulEmpty">
+<li class="compact toc ulBare ulEmpty" id="section-toc.1-1.3.2.1">
+                <p id="section-toc.1-1.3.2.1.1"><a href="#section-3.1" class="auto internal xref"></a><a href="#name-31-krav-pa-granskare" class="internal xref">3.1 Krav på granskare</a></p>
+</li>
+              <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.3.2.2">
+                <p id="section-toc.1-1.3.2.2.1"><a href="#section-3.2" class="auto internal xref"></a><a href="#name-32-utlatandets-form" class="internal xref">3.2 Utlåtandets form</a></p>
+</li>
+              <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.3.2.3">
+                <p id="section-toc.1-1.3.2.3.1"><a href="#section-3.3" class="auto internal xref"></a><a href="#name-33-tidpunkt-for-granskning" class="internal xref">3.3 Tidpunkt för granskning</a></p>
+</li>
+              <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.3.2.4">
+                <p id="section-toc.1-1.3.2.4.1"><a href="#section-3.4" class="auto internal xref"></a><a href="#name-34-stickprovsbaserad-uppfol" class="internal xref">3.4 Stickprovsbaserad uppföljning</a></p>
+</li>
+            </ul>
 </li>
           <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.4">
-            <p id="section-toc.1-1.4.1"><a href="#appendix-A" class="auto internal xref"></a><a href="#name-authors-address" class="internal xref">Kontakt</a></p>
+            <p id="section-toc.1-1.4.1"><a href="#section-4" class="auto internal xref"></a><a href="#name-4-avgransningar" class="internal xref">4. Avgränsningar</a></p>
+<ul class="compact toc ulBare ulEmpty">
+<li class="compact toc ulBare ulEmpty" id="section-toc.1-1.4.2.1">
+                <p id="section-toc.1-1.4.2.1.1"><a href="#section-4.1" class="auto internal xref"></a><a href="#name-41-vad-som-regleras-i-tilla" class="internal xref">4.1 Vad som regleras i tillämpningskraven, inte i detta dokument</a></p>
+</li>
+              <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.4.2.2">
+                <p id="section-toc.1-1.4.2.2.1"><a href="#section-4.2" class="auto internal xref"></a><a href="#name-42-vad-som-regleras-i-annan" class="internal xref">4.2 Vad som regleras i annan ordning</a></p>
+</li>
+            </ul>
+</li>
+          <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.5">
+            <p id="section-toc.1-1.5.1"><a href="#appendix-A" class="auto internal xref"></a><a href="#name-authors-address" class="internal xref">Kontakt</a></p>
 </li>
         </ul>
 </nav>
 </section>
 </div>
-<div id="innehall">
+<div id="avsnitt-1-bakgrund-och-inriktning">
 <section id="section-1">
-      <h2 id="name-vad-dokumentet-inneh229ller">
-<a href="#section-1" class="section-number selfRef">1. </a><a href="#name-vad-dokumentet-inneh229ller" class="section-name selfRef">Vad dokumentet inneh&#229;ller</a>
+      <h2 id="name-1-bakgrund-och-inriktning">
+<a href="#name-1-bakgrund-och-inriktning" class="section-name selfRef">1. Bakgrund och inriktning</a>
       </h2>
-<p id="section-1-1">Dokumentet anger grundläggande komponentkrav för aktörer som tillhandahåller en anslutningstjänst (Intermediate Entity), en tillitsankartjänst (Trust Anchor) eller en uppslags- och verifieringstjänst (Federation Resolver) inom en federationskontext. Kraven är miniminivåer för komponentens tekniska och organisatoriska egenskaper.<a href="#section-1-1" class="pilcrow">¶</a></p>
-<p id="section-1-2">Dokumentet innehåller kraven K1–K13. De är ordnade under rubrikerna betrodda roller och behörigheter, kryptografiskt nyckelmaterial, drift och skydd, teknisk spårbarhet och federationsstruktur.<a href="#section-1-2" class="pilcrow">¶</a></p>
-<p id="section-1-3">Kraven är utformade för att kunna verifieras med ett oberoende tredjepartsutlåtande. Dokumentet beskriver granskningsprinciperna, kraven på granskare, utlåtandets form, tidpunkten för granskning och stickprovsbaserad uppföljning. Sist anger dokumentet vad som regleras i tillämpningskraven och i annan ordning.<a href="#section-1-3" class="pilcrow">¶</a></p>
+<div id="avsnitt-1-1-vad-detta-dokument-ar">
+<section id="section-1.1">
+        <h3 id="name-11-vad-detta-dokument-ar">
+<a href="#name-11-vad-detta-dokument-ar" class="section-name selfRef">1.1 Vad detta dokument är</a>
+        </h3>
+<p id="section-1.1-1">Detta dokument anger grundläggande komponentkrav för aktörer som tillhandahåller anslutningstjänst (Intermediate Entity), tillitsankartjänst (Trust Anchor) eller uppslags- och verifieringstjänst (Federation Resolver) inom en federationskontext. Med grundläggande komponentkrav avses miniminivåer för tekniska och organisatoriska egenskaper hos komponenten avseende säkerhet, livscykelhantering, interoperabilitet och tekniskt beteende.<a href="#section-1.1-1" class="pilcrow">¶</a></p>
+<p id="section-1.1-2">Kraven är utformade för att kunna verifieras med ett oberoende tredjepartsutlåtande. Varje krav ska kunna besvaras med ja eller nej utifrån objektiv observation utan att granskaren behöver göra en bedömning av överensstämmelse mellan ett abstrakt krav och en lokalt utformad rutin.<a href="#section-1.1-2" class="pilcrow">¶</a></p>
 </section>
 </div>
-<div id="malgrupp">
+<div id="avsnitt-1-2-relation-till-anslutnings-och-registreringskrav">
+<section id="section-1.2">
+        <h3 id="name-12-relation-till-anslutning">
+<a href="#name-12-relation-till-anslutning" class="section-name selfRef">1.2 Relation till anslutnings- och registreringskrav</a>
+        </h3>
+<p id="section-1.2-1">Detta dokument är ett komplement till tillämpningskraven. Tillsammans bildar de en sammanhängande kravstruktur för federationsinfrastrukturen, men de reglerar olika saker.<a href="#section-1.2-1" class="pilcrow">¶</a></p>
+<p id="section-1.2-2">Tillämpningskraven anger hur en process, roll eller anslutningssituation ska genomföras, d.v.s. hur aktörer ska agera i ett visst sammanhang. Dit hör verifiering av aktörens identitet och juridiska status, vilka roller aktören ska anmäla gentemot federationen, krav på systematiskt informationssäkerhetsarbete, samt dokumentation och spårbarhet av de kontroller som genomförs vid anslutning och registrering.<a href="#section-1.2-2" class="pilcrow">¶</a></p>
+<p id="section-1.2-3">Detta dokument anger i stället miniminivåer för komponentens egenskaper:<a href="#section-1.2-3" class="pilcrow">¶</a></p>
+<ul class="compact">
+<li class="compact" id="section-1.2-4.1">hur nyckelmaterial skyddas,<a href="#section-1.2-4.1" class="pilcrow">¶</a>
+</li>
+          <li class="compact" id="section-1.2-4.2">hur komponentens åtkomst är begränsad,<a href="#section-1.2-4.2" class="pilcrow">¶</a>
+</li>
+          <li class="compact" id="section-1.2-4.3">hur komponenten beter sig tekniskt och<a href="#section-1.2-4.3" class="pilcrow">¶</a>
+</li>
+          <li class="compact" id="section-1.2-4.4">hur dess tekniska händelser är spårbara.<a href="#section-1.2-4.4" class="pilcrow">¶</a>
+</li>
+        </ul>
+<p id="section-1.2-5">De två kravmängderna förutsätter och refererar till varandra. En aktör som tillhandahåller en federationsinfrastrukturtjänst ska uppfylla både kraven i detta dokument och de tillämpningskrav som gäller för den verksamhet aktören bedriver. Frågor som regleras i tillämpningskraven som t.ex. verifiering av juridisk person, anmälda roller gentemot federationen, systematiskt informationssäkerhetsarbete och processdokumentation av anslutningsärenden upprepas inte i detta dokument.<a href="#section-1.2-5" class="pilcrow">¶</a></p>
+</section>
+</div>
+<div id="avsnitt-1-3-granskningsprinciper">
+<section id="section-1.3">
+        <h3 id="name-13-granskningsprinciper">
+<a href="#name-13-granskningsprinciper" class="section-name selfRef">1.3 Granskningsprinciper</a>
+        </h3>
+<p id="section-1.3-1">Kraven i detta dokument är utformade med följande principer:<a href="#section-1.3-1" class="pilcrow">¶</a></p>
+<ul class="compact">
+<li class="compact" id="section-1.3-2.1">
+            <strong>Aktören bär kostnaden.</strong> Granskning bekostas av den aktör som tillhandahåller tjänsten.<a href="#section-1.3-2.1" class="pilcrow">¶</a>
+</li>
+          <li class="compact" id="section-1.3-2.2">
+            <strong>Tredjepartsutlåtande.</strong> Granskningen genomförs av en oberoende part (revisionsbyrå eller motsvarande) som gör ett utlåtande om huruvida kraven är uppfyllda.<a href="#section-1.3-2.2" class="pilcrow">¶</a>
+</li>
+          <li class="compact" id="section-1.3-2.3">
+            <strong>Verifiering, inte bedömning.</strong> Granskaren ska kunna konstatera uppfyllnad genom observation, dokumentgranskning och stickprov, inte genom att bedöma lämpligheten i en rutin.<a href="#section-1.3-2.3" class="pilcrow">¶</a>
+</li>
+          <li class="compact" id="section-1.3-2.4">
+            <strong>Genomförbarhet och proportionalitet.</strong> Granskningen ska kunna genomföras inom rimlig tid och kostnad. Om granskningen av kraven är för omfattande eller kostnadsdrivande riskerar genomförbarheten att gå förlorad, då få eller inga aktörer kan ta de roller som skapar förutsättningar för federativ samverkan.<a href="#section-1.3-2.4" class="pilcrow">¶</a>
+</li>
+          <li class="compact" id="section-1.3-2.5">
+            <strong>Stickprovsbaserad uppföljning.</strong> Federationsoperatören följer löpande upp aktörens efterlevnad av tillämpningskraven genom att begära in ärendedokumentation från genomförda anslutningar och registreringar (stickprov).<a href="#section-1.3-2.5" class="pilcrow">¶</a>
+</li>
+        </ul>
+</section>
+</div>
+</section>
+</div>
+<div id="avsnitt-2-krav">
 <section id="section-2">
-      <h2 id="name-vem-dokumentet-riktar-sig-t">
-<a href="#section-2" class="section-number selfRef">2. </a><a href="#name-vem-dokumentet-riktar-sig-t" class="section-name selfRef">Vem dokumentet riktar sig till</a>
+      <h2 id="name-2-krav">
+<a href="#name-2-krav" class="section-name selfRef">2. Krav</a>
       </h2>
-<p id="section-2-1">Dokumentet anger krav på de tjänster som federationsoperatören och anslutningsoperatörerna tillhandahåller. Det beskriver också förutsättningarna för den oberoende part som granskar kraven.<a href="#section-2-1" class="pilcrow">¶</a></p>
+<div id="avsnitt-betrodda-roller-och-behorigheter">
+<section id="section-2.1">
+        <h3 id="name-betrodda-roller-och-behorig">
+<a href="#name-betrodda-roller-och-behorig" class="section-name selfRef">Betrodda roller och behörigheter</a>
+        </h3>
+<table class="center" id="table-1">
+<thead>
+            <tr>
+              <th class="text-left" rowspan="1" colspan="1">Krav-ID</th>
+              <th class="text-left" rowspan="1" colspan="1">Krav</th>
+              <th class="text-left" rowspan="1" colspan="1">Verifiering</th>
+              <th class="text-left" rowspan="1" colspan="1">Motivering</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="text-left" rowspan="1" colspan="1">K1</td>
+              <td class="text-left" rowspan="1" colspan="1">Aktören ska ha identifierat och dokumenterat vilka fysiska personer som har behörighet att administrera federationsinfrastrukturtjänsten, hantera kryptografiskt nyckelmaterial eller godkänna publicering av metadata. Förteckningen ska ange namn, roll och vilken behörighet personen har.</td>
+              <td class="text-left" rowspan="1" colspan="1">Granskaren begär ut aktörens förteckning över behöriga personer. Granskaren kontrollerar att förteckningen existerar, har en fastställd version, anger namn, roll och behörighet för varje person, samt att förteckningen är daterad och formellt fastställd.</td>
+              <td class="text-left" rowspan="1" colspan="1">Tydlighet i roller och ansvar. Förteckningen i K1 används framför allt för att granskaren ska kunna jämföra den mot de faktiska kontona i K2 och mot ceremoniprotokollen i K7.<br>
+Utöver namn bör en entydig identifierare eller motsvarande anges.<br>
+Jmfr. ISO/IEC 27002 kap. 5.2.<br>
+En frågeställning är om det behöver ställas krav på bakgrundskontroll av personal, utöver vad som följer av CSL eller annan relevant lagstiftning?</td>
+            </tr>
+            <tr>
+              <td class="text-left" rowspan="1" colspan="1">K2</td>
+              <td class="text-left" rowspan="1" colspan="1">Behörigheter till federationsinfrastrukturtjänstens administrativa funktioner och nyckelhanteringsfunktioner ska vara begränsade till de personer som identifierats enligt K1.<br>
+Inga andra personer ska ha åtkomst.</td>
+              <td class="text-left" rowspan="1" colspan="1">Granskaren jämför förteckningen enligt K1 med den faktiska behörighetskonfigurationen i tjänstens administrativa funktioner. Granskaren kontrollerar att varje konto eller behörighet i systemet motsvarar en person i förteckningen och att inga ytterligare konton eller behörigheter finns.</td>
+              <td class="text-left" rowspan="1" colspan="1">Obehörig ska inte få eller kunna aktivera signeringsnyckeln.</td>
+            </tr>
+            <tr>
+              <td class="text-left" rowspan="1" colspan="1">K3</td>
+              <td class="text-left" rowspan="1" colspan="1">Aktören ska ha dokumenterat vilka säkerhetskritiska roller som av säkerhetsskäl inte samtidigt får innehas av samma fysiska person, samt hur beslut om sådan rolltilldelning fattas. Dokumentationen ska minst omfatta separation mellan den som administrerar behörigheter och den som administrerar säkerhetsloggar. Den faktiska rolltilldelningen ska överensstämma med dokumentationen.</td>
+              <td class="text-left" rowspan="1" colspan="1">Granskaren begär ut aktörens dokumentation över oförenliga roller och beslutsordning för rolltilldelning. Granskaren kontrollerar att dokumentationen finns, är fastställd, och minst omfattar separation mellan behörighetsadministration och loggadministration. Granskaren jämför den faktiska rolltilldelningen (enligt K1) med dokumentationen och kontrollerar att ingen person innehar roller som dokumentationen anger som oförenliga.</td>
+              <td class="text-left" rowspan="1" colspan="1">Minskar risk för bedrägeri och kringgående av säkerhetsåtgärder.<br>
+Finns motsvarande kontroll i ISO/IEC 27002 (kap. 5.3).</td>
+            </tr>
+          </tbody>
+        </table>
 </section>
 </div>
-<div id="sammanhang">
+<div id="avsnitt-kryptografiskt-nyckelmaterial">
+<section id="section-2.2">
+        <h3 id="name-kryptografiskt-nyckelmateri">
+<a href="#name-kryptografiskt-nyckelmateri" class="section-name selfRef">Kryptografiskt nyckelmaterial</a>
+        </h3>
+<table class="center" id="table-2">
+<thead>
+            <tr>
+              <th class="text-left" rowspan="1" colspan="1">Krav-ID</th>
+              <th class="text-left" rowspan="1" colspan="1">Krav</th>
+              <th class="text-left" rowspan="1" colspan="1">Verifiering</th>
+              <th class="text-left" rowspan="1" colspan="1">Motivering</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="text-left" rowspan="1" colspan="1">K4</td>
+              <td class="text-left" rowspan="1" colspan="1">Signeringsnycklar som används för att signera subordinate statements, entity statements eller annan federationsmetadata ska lagras i kryptografisk hårdvarumodul (HSM) eller likvärdig hårdvarubunden säkerhetsmekanism med aktiva säkerhetsmekanismer som motverkar såväl fysiska som logiska försök att röja nyckelmaterialet.<br>
+Nyckelmaterialet ska inte kunna exporteras eller läsas i klartext utanför säkerhetsmekanismen.</td>
+              <td class="text-left" rowspan="1" colspan="1">Granskaren tar del av dokumentation om vilken hårdvarumodul eller säkerhetsmekanism som tillämpas (modellbeteckning, certifieringsnivå eller motsvarande) och observerar den tekniska konfigurationen. Granskaren kontrollerar att säkerhetsmekanismen är konfigurerad så att den inte medger att nyckelmaterialet exporteras eller läses i klartext utanför mekanismen (t.ex. att nyckeln är genererad som icke-exporterbar).</td>
+              <td class="text-left" rowspan="1" colspan="1">Minskar risken att signeringsnyckel röjs. Signering ska endast kunna ske med den fysiska HSM där nyckeln lagras.<br>
+Signeringsnyckel får exporteras i krypterad form (wrappad), t.ex. för backup, men aldrig i klartext utanför HSM.</td>
+            </tr>
+            <tr>
+              <td class="text-left" rowspan="1" colspan="1">K5</td>
+              <td class="text-left" rowspan="1" colspan="1">Aktören ska ha en dokumenterad rutin för nyckelgenerering, nyckelrotation, nödåterkallelse och backup av nyckelmaterial. Rutinen ska ange vem som får genomföra respektive åtgärd, hur åtgärden genomförs och hur den dokumenteras.</td>
+              <td class="text-left" rowspan="1" colspan="1">Granskaren begär ut rutindokumentet och kontrollerar att det finns, har en fastställd version, och beskriver samtliga delmoment (generering, rotation, nödåterkallelse, backup). Granskaren kontrollerar att rutinen anger ansvariga roller och att rollerna motsvarar personer i förteckningen enligt K1.</td>
+              <td class="text-left" rowspan="1" colspan="1">Tydlighet i ansvarsfördelning och hur saker ska göras. Minskad risk för att nyckel förloras om det finns rutin för<br>
+                <em>återställning</em><br>
+från backup.</td>
+            </tr>
+            <tr>
+              <td class="text-left" rowspan="1" colspan="1">K6</td>
+              <td class="text-left" rowspan="1" colspan="1">Genomförd nyckelgenerering och nyckelrotation ska kunna verifieras genom logg eller annat spår som anger tidpunkt, utförare och åtgärd.</td>
+              <td class="text-left" rowspan="1" colspan="1">Granskaren begär att aktören visar logg eller annat spår från minst en genomförd nyckelgenerering eller nyckelrotation. Granskaren kontrollerar att loggen anger tidpunkt, utförare och vilken åtgärd som genomfördes.</td>
+              <td class="text-left" rowspan="1" colspan="1">Ger ytterligare bekräftelse på att aktören följer de rutiner som dokumenterats i K5.<br>
+Önskvärt om varje signering som görs av HSM också kan loggas.</td>
+            </tr>
+            <tr>
+              <td class="text-left" rowspan="1" colspan="1">K7</td>
+              <td class="text-left" rowspan="1" colspan="1">Kritiska nyckeloperationer som nyckelgenerering, nyckelaktivering, backup eller export av nyckelmaterial, återställning från backup, nyckelförstöring och nyckelrotation ska endast kunna genomföras genom medverkan av minst två behöriga personer (flerpersonkontroll). Varje genomförd nyckelceremoni ska dokumenteras med datum, deltagare, utförda moment och resultat.</td>
+              <td class="text-left" rowspan="1" colspan="1">Granskaren begär ut dokumentation (ceremoniprotokoll) från genomförda nyckelceremonier. Granskaren kontrollerar att protokoll finns för genomförda ceremonier och att varje protokoll anger datum, namngivna deltagare (minst två), utförda moment och resultat, samt att deltagarna finns i förteckningen enligt K1. Granskaren kontrollerar att den tekniska eller administrativa lösningen är konfigurerad så att kritiska nyckeloperationer inte kan genomföras av en ensam person. Har aktören ännu inte genomfört en skarp ceremoni ska minst ett dokumenterat verifieringsprotokoll från en testad genomförandeprocedur kunna uppvisas.</td>
+              <td class="text-left" rowspan="1" colspan="1">Minskad risk att en enda (obehörig) person aktiverar signeringsnyckel ensam.<br>
+                <br>
+                <br>
+Eftersom signeringar rimligen görs väldigt sällan är frågan om det kan kravställas att själva signeringen ska göras med flerpersonkontroll? Kravet kan realiseras med en procedur om det saknas teknisk funktionalitet.</td>
+            </tr>
+          </tbody>
+        </table>
+</section>
+</div>
+<div id="avsnitt-drift-och-skydd">
+<section id="section-2.3">
+        <h3 id="name-drift-och-skydd">
+<a href="#name-drift-och-skydd" class="section-name selfRef">Drift och skydd</a>
+        </h3>
+<table class="center" id="table-3">
+<thead>
+            <tr>
+              <th class="text-left" rowspan="1" colspan="1">Krav-ID</th>
+              <th class="text-left" rowspan="1" colspan="1">Krav</th>
+              <th class="text-left" rowspan="1" colspan="1">Verifiering</th>
+              <th class="text-left" rowspan="1" colspan="1">Motivering</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="text-left" rowspan="1" colspan="1">K8</td>
+              <td class="text-left" rowspan="1" colspan="1">Federationsinfrastrukturtjänsten ska vara tillgänglig och nåbar för federationskontextens parter för uppslag och verifiering av metadata enligt tillämplig teknisk profil. Aktören ska transparent deklarera tjänstens tillgänglighet på det sätt som anges i tillämplig federationskontext.</td>
+              <td class="text-left" rowspan="1" colspan="1">Granskaren verifierar att tjänsten exponerar och korrekt besvarar samtliga de federationsgränssnitt som tillämplig teknisk profil (se Bilaga B - Tekniskt ramverk) föreskriver för tjänstens roll (tillitsankartjänst, anslutningstjänst respektive uppslags- och verifieringstjänst), och att inget föreskrivet gränssnitt saknas. Granskaren kontrollerar att aktören har dokumenterad driftövervakning som visar att tjänsten är aktivt övervakad, och att aktören deklarerat tillgängligheten enligt federationskontextens format.</td>
+              <td class="text-left" rowspan="1" colspan="1">Tillgänglighet för federationsinfrastrukturtjänsten.</td>
+            </tr>
+            <tr>
+              <td class="text-left" rowspan="1" colspan="1">K9</td>
+              <td class="text-left" rowspan="1" colspan="1">Kommunikation till och från federationsinfrastrukturtjänsten ska skyddas med kryptografiska protokoll mot insyn och manipulation, i enlighet med erkänd praxis för transportkryptering (t.ex. NIST SP 800-52 Rev. 2 eller motsvarande).</td>
+              <td class="text-left" rowspan="1" colspan="1">Granskaren kontrollerar TLS-konfiguration eller motsvarande transportskydd på tjänstens publika endpoints. Granskaren verifierar att protokollversion och krypteringssviter följer den standard som anges i tillämplig teknisk profil eller erkänd praxis (t.ex. TLS 1.3, eller TLS 1.2 med starka krypteringssviter enligt NIST SP 800-52 Rev. 2).</td>
+              <td class="text-left" rowspan="1" colspan="1">Minskad risk för avlyssning och manipulation av federationsinfrastrukturtjänstens trafik.</td>
+            </tr>
+            <tr>
+              <td class="text-left" rowspan="1" colspan="1">K10</td>
+              <td class="text-left" rowspan="1" colspan="1">Åtkomst till federationsinfrastrukturtjänstens administrativa funktioner och nyckelhanteringsfunktioner ska kräva stark autentisering med flerfaktorsautentisering (MFA). Åtkomst kan därutöver begränsas till identifierade och kontrollerade nätverksmiljöer som ett kompletterande skydd.</td>
+              <td class="text-left" rowspan="1" colspan="1">Granskaren kontrollerar att åtkomst till administrativa funktioner kräver flerfaktorsautentisering. Granskaren verifierar att gränssnittet inte är åtkomligt utan MFA. Om aktören tillämpar nätverksbegränsning som kompletterande skydd kontrolleras att denna är konfigurerad, men nätverksbegränsning ersätter inte kravet på MFA.</td>
+              <td class="text-left" rowspan="1" colspan="1">Minskad risk för att obehörig får åtkomst till federationsinfrastrukturtjänstens administrativa funktioner och nyckelhanteringsfunktioner.</td>
+            </tr>
+          </tbody>
+        </table>
+</section>
+</div>
+<div id="avsnitt-teknisk-sparbarhet">
+<section id="section-2.4">
+        <h3 id="name-teknisk-sparbarhet">
+<a href="#name-teknisk-sparbarhet" class="section-name selfRef">Teknisk spårbarhet</a>
+        </h3>
+<table class="center" id="table-4">
+<thead>
+            <tr>
+              <th class="text-left" rowspan="1" colspan="1">Krav-ID</th>
+              <th class="text-left" rowspan="1" colspan="1">Krav</th>
+              <th class="text-left" rowspan="1" colspan="1">Verifiering</th>
+              <th class="text-left" rowspan="1" colspan="1">Motivering</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="text-left" rowspan="1" colspan="1">K11</td>
+              <td class="text-left" rowspan="1" colspan="1">Varje signering, publicering, ändring eller borttagning av<br>
+subordinate statement, entity statement eller annan federationsmetadata<br>
+ska loggas med minst tidpunkt, utförare (person eller system), förändring och åtgärd. Loggen ska skyddas mot förändring av den personal som administrerar federationsinfrastrukturtjänsten.</td>
+              <td class="text-left" rowspan="1" colspan="1">Granskaren kontrollerar att loggsystemet registrerar angivna uppgifter genom att inspektera minst tre loggposter. Granskaren kontrollerar att loggarna är skyddade mot förändring av administrerande personal genom tekniska kontroller, exempelvis separat loggsystem som administreras av andra personer, write-once-lagring, eller annan kontrollmekanism som hindrar ändring och radering. Granskaren verifierar att de personer som har administrationsbehörighet enligt K1 inte samtidigt kan ändra eller radera loggar.</td>
+              <td class="text-left" rowspan="1" colspan="1">Minskad risk för obehörig illvillig eller felaktig ändring eller borttag av claims eller metadata. Minskad risk att loggar går förlorade eller manipuleras av person med administratörsbehörighet.</td>
+            </tr>
+            <tr>
+              <td class="text-left" rowspan="1" colspan="1">K12</td>
+              <td class="text-left" rowspan="1" colspan="1">Åtkomst till federationsinfrastrukturtjänstens administrativa funktioner och nyckelhanteringsfunktioner ska loggas med minst tidpunkt, identitet på den som fått åtkomst och vilken autentiseringshändelse som skett. Loggen ska skyddas mot förändring av den personal som administrerar tjänsten.</td>
+              <td class="text-left" rowspan="1" colspan="1">Granskaren inspekterar minst tre loggposter från åtkomst- eller autentiseringsloggen och kontrollerar att de anger tidpunkt, identitet och autentiseringshändelse. Granskaren kontrollerar att loggen är skyddad mot förändring av administrerande personal enligt samma princip som K11.</td>
+              <td class="text-left" rowspan="1" colspan="1">Minskad risk att loggar går förlorade eller manipuleras av person med administratörsbehörighet.</td>
+            </tr>
+          </tbody>
+        </table>
+</section>
+</div>
+<div id="avsnitt-federationsstruktur">
+<section id="section-2.5">
+        <h3 id="name-federationsstruktur">
+<a href="#name-federationsstruktur" class="section-name selfRef">Federationsstruktur</a>
+        </h3>
+<table class="center" id="table-5">
+<thead>
+            <tr>
+              <th class="text-left" rowspan="1" colspan="1">Krav-ID</th>
+              <th class="text-left" rowspan="1" colspan="1">Krav</th>
+              <th class="text-left" rowspan="1" colspan="1">Verifiering</th>
+              <th class="text-left" rowspan="1" colspan="1">Motivering</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="text-left" rowspan="1" colspan="1">K13</td>
+              <td class="text-left" rowspan="1" colspan="1">Federationsinfrastrukturtjänsten ska säkerställa att publicerade Entity Statements, inklusive federationsrelationer, metadatapolicies och begränsningar (constraints), överensstämmer med fastställda regler och dokumenterade mandat. Ändringar i publicerad metadata ska vara spårbara till dokumenterade ändringsunderlag.</td>
+              <td class="text-left" rowspan="1" colspan="1">Granskaren begär ut aktörens ändringsunderlag för ett urval av publicerade Entity Statements och genomförda metadataändringar. Granskaren kontrollerar att ändringarna är spårbara till underlagen och har genomförts i enlighet med fastställda regler och mandat.</td>
+              <td class="text-left" rowspan="1" colspan="1">Spårbarhet krävs för att säkerställa att förändringar i publicerad metadata är kontrollerade och kan härledas till ett dokumenterat underlag. Det möjliggör efterhandsgranskning och gör det möjligt att upptäcka och utreda felaktiga eller obehöriga förändringar som kan påverka tilliten inom federationen.</td>
+            </tr>
+          </tbody>
+        </table>
+</section>
+</div>
+</section>
+</div>
+<div id="avsnitt-3-granskning-och-uppfoljning">
 <section id="section-3">
-      <h2 id="name-hur-dokumentet-h228nger-iho">
-<a href="#section-3" class="section-number selfRef">3. </a><a href="#name-hur-dokumentet-h228nger-iho" class="section-name selfRef">Hur dokumentet h&#228;nger ihop med &#246;vriga delar</a>
+      <h2 id="name-3-granskning-och-uppfoljnin">
+<a href="#name-3-granskning-och-uppfoljnin" class="section-name selfRef">3. Granskning och uppföljning</a>
       </h2>
-<p id="section-3-1">Dokumentet är ett kravdokument i federationsramverket, under rubriken Krav på federationsroller. Det är ett komplement till tillämpningskraven: <a href="https://diggsweden.github.io/sib-federation-framework/0.8/sib-ramverk-anslutning-anslutningsoperatorer.html">Till&#228;mpningskrav vid anslutning av anslutningsoperat&#246;rer</a> och <a href="https://diggsweden.github.io/sib-federation-framework/0.8/sib-ramverk-anslutning-federationsmedlemmar.html">Till&#228;mpningskrav vid anslutning av federationsmedlemmar</a>. Tillämpningskraven anger hur en process, roll eller anslutningssituation genomförs. Det här dokumentet anger miniminivåer för komponentens egenskaper.<a href="#section-3-1" class="pilcrow">¶</a></p>
-<p id="section-3-2">Om bestämmelser i ramverkets dokument är motstridiga gäller en tolkningsordning: huvuddokumentet går före bilagorna, och bilagorna går före kravdokumenten. Tolkningsordningen framgår av avsnitt 4.3 i <a href="https://diggsweden.github.io/sib-federation-framework/0.8/sib-ramverk.html">huvuddokumentet</a>.<a href="#section-3-2" class="pilcrow">¶</a></p>
+<div id="avsnitt-3-1-krav-pa-granskare">
+<section id="section-3.1">
+        <h3 id="name-31-krav-pa-granskare">
+<a href="#name-31-krav-pa-granskare" class="section-name selfRef">3.1 Krav på granskare</a>
+        </h3>
+<p id="section-3.1-1">Granskningen ska genomföras av en oberoende granskare som uppfyller följande:<a href="#section-3.1-1" class="pilcrow">¶</a></p>
+<ul class="compact">
+<li class="compact" id="section-3.1-2.1">
+            <strong>Oberoende.</strong> Granskaren ska vara oberoende från den aktör som granskas. Granskaren får inte ha deltagit i utformning, implementation eller drift av den tjänst som granskas.<a href="#section-3.1-2.1" class="pilcrow">¶</a>
+</li>
+          <li class="compact" id="section-3.1-2.2">
+            <p id="section-3.1-2.2.1"><strong>Kompetens.</strong> Granskningen ska genomföras under ansvar av en granskare med dokumenterad revisionskompetens i kombination med dokumenterad kompetens inom informationssäkerhet. Granskningsteamet ska sammantaget täcka både revisionsmetodik och teknisk informationssäkerhet. Kravet kan uppfyllas genom att:<a href="#section-3.1-2.2.1" class="pilcrow">¶</a></p>
+<ul class="compact">
+<li class="compact" id="section-3.1-2.2.2.1">en auktoriserad eller godkänd revisor enligt Revisorsinspektionens regelverk genomför granskningen med stöd av sakkunnig inom informationssäkerhet i granskningsteamet, eller<a href="#section-3.1-2.2.2.1" class="pilcrow">¶</a>
+</li>
+              <li class="compact" id="section-3.1-2.2.2.2">en certifierad informationssäkerhetsrevisor (t.ex. CISA enligt ISACA eller QSA enligt PCI DSS) genomför granskningen.<a href="#section-3.1-2.2.2.2" class="pilcrow">¶</a>
+</li>
+            </ul>
+</li>
+          <li class="compact" id="section-3.1-2.3">
+            <strong>Ansvar.</strong> Granskaren ska ha yrkesmässig ansvarsförsäkring.<a href="#section-3.1-2.3" class="pilcrow">¶</a>
+</li>
+        </ul>
+</section>
+</div>
+<div id="avsnitt-3-2-utlatandets-form">
+<section id="section-3.2">
+        <h3 id="name-32-utlatandets-form">
+<a href="#name-32-utlatandets-form" class="section-name selfRef">3.2 Utlåtandets form</a>
+        </h3>
+<p id="section-3.2-1">Utlåtandet ska ange:<a href="#section-3.2-1" class="pilcrow">¶</a></p>
+<ul class="compact">
+<li class="compact" id="section-3.2-2.1">vilka krav som granskats,<a href="#section-3.2-2.1" class="pilcrow">¶</a>
+</li>
+          <li class="compact" id="section-3.2-2.2">vilken metod som använts för verifiering av respektive krav,<a href="#section-3.2-2.2" class="pilcrow">¶</a>
+</li>
+          <li class="compact" id="section-3.2-2.3">eventuella avvikelser med beskrivning av vad som observerats,<a href="#section-3.2-2.3" class="pilcrow">¶</a>
+</li>
+          <li class="compact" id="section-3.2-2.4">datum för granskning,<a href="#section-3.2-2.4" class="pilcrow">¶</a>
+</li>
+          <li class="compact" id="section-3.2-2.5">granskarens namn, yrkeskvalifikation och kontaktuppgifter.<a href="#section-3.2-2.5" class="pilcrow">¶</a>
+</li>
+        </ul>
+<p id="section-3.2-3">Granskningen bör utformas som ett uppdrag enligt ISRS 4400 (Agreed-Upon Procedures) eller motsvarande standard för överenskomna granskningsåtgärder. Granskaren rapporterar iakttagelser från de överenskomna åtgärderna, och federationsoperatören drar slutsats om kravuppfyllnad utifrån rapporterade iakttagelser.<a href="#section-3.2-3" class="pilcrow">¶</a></p>
+</section>
+</div>
+<div id="avsnitt-3-3-tidpunkt-for-granskning">
+<section id="section-3.3">
+        <h3 id="name-33-tidpunkt-for-granskning">
+<a href="#name-33-tidpunkt-for-granskning" class="section-name selfRef">3.3 Tidpunkt för granskning</a>
+        </h3>
+<p id="section-3.3-1">Innan en aktör börjar tillhandahålla anslutningstjänst eller tillitsankartjänst ska aktören överlämna ett utlåtande till federationsoperatören som bekräftar att samtliga tillämpliga krav är uppfyllda. Utlåtandet gäller i högst 24 månader. Inför förnyelse ska en ny granskning genomföras.<a href="#section-3.3-1" class="pilcrow">¶</a></p>
+</section>
+</div>
+<div id="avsnitt-3-4-stickprovsbaserad-uppfoljning">
+<section id="section-3.4">
+        <h3 id="name-34-stickprovsbaserad-uppfol">
+<a href="#name-34-stickprovsbaserad-uppfol" class="section-name selfRef">3.4 Stickprovsbaserad uppföljning</a>
+        </h3>
+<p id="section-3.4-1">Utöver tredjepartsgranskningen av kraven i detta dokument följer federationsoperatören löpande upp aktörens efterlevnad av tillämpningskraven genom att begära in den ärendedokumentation som tillämpningskraven föreskriver för genomförda anslutningar och registreringar.<a href="#section-3.4-1" class="pilcrow">¶</a></p>
+<p id="section-3.4-2">För nya aktörer ska dokumentation för de tio första ärendena överlämnas till federationsoperatören. Därefter sker uppföljning genom stickprov i den omfattning och frekvens som federationsoperatören beslutar.<a href="#section-3.4-2" class="pilcrow">¶</a></p>
+</section>
+</div>
+</section>
+</div>
+<div id="avsnitt-4-avgransningar">
+<section id="section-4">
+      <h2 id="name-4-avgransningar">
+<a href="#name-4-avgransningar" class="section-name selfRef">4. Avgränsningar</a>
+      </h2>
+<div id="avsnitt-4-1-vad-som-regleras-i-tillampningskraven-inte-i-detta-dokument">
+<section id="section-4.1">
+        <h3 id="name-41-vad-som-regleras-i-tilla">
+<a href="#name-41-vad-som-regleras-i-tilla" class="section-name selfRef">4.1 Vad som regleras i tillämpningskraven, inte i detta dokument</a>
+        </h3>
+<p id="section-4.1-1">Följande frågor regleras i tillämpningskraven och ingår inte i detta dokument:<a href="#section-4.1-1" class="pilcrow">¶</a></p>
+<ul class="compact">
+<li class="compact" id="section-4.1-2.1">
+            <strong>Verifiering av aktörens identitet och juridiska status</strong> (registrerad juridisk person, organisationsnummer, säte).<a href="#section-4.1-2.1" class="pilcrow">¶</a>
+</li>
+          <li class="compact" id="section-4.1-2.2">
+            <strong>Roller som aktören anmäler gentemot federationen</strong> (behörig företrädare, kontaktpersoner och deras mandat).<a href="#section-4.1-2.2" class="pilcrow">¶</a>
+</li>
+          <li class="compact" id="section-4.1-2.3">
+            <strong>Krav på systematiskt och riskbaserat informationssäkerhetsarbete.</strong><a href="#section-4.1-2.3" class="pilcrow">¶</a>
+</li>
+          <li class="compact" id="section-4.1-2.4">
+            <strong>Processdokumentation och spårbarhet av genomförda kontroller</strong> vid anslutning och registrering (vem som verifierade vad, med vilka källor, med vilket utfall).<a href="#section-4.1-2.4" class="pilcrow">¶</a>
+</li>
+        </ul>
+</section>
+</div>
+<div id="avsnitt-4-2-vad-som-regleras-i-annan-ordning">
+<section id="section-4.2">
+        <h3 id="name-42-vad-som-regleras-i-annan">
+<a href="#name-42-vad-som-regleras-i-annan" class="section-name selfRef">4.2 Vad som regleras i annan ordning</a>
+        </h3>
+<p id="section-4.2-1">Följande frågor regleras av annan normering eller inom respektive federationskontext och ingår inte i detta dokument:<a href="#section-4.2-1" class="pilcrow">¶</a></p>
+<ul class="compact">
+<li class="compact" id="section-4.2-2.1">
+            <strong>Informationssäkerhetsarbetets detaljerade utformning och mognad</strong> (fullständigt ledningssystem, kontinuitetsplanering), regleras genom cybersäkerhetslagen, myndighetsinstruktioner eller aktörens egna åtaganden.<a href="#section-4.2-2.1" class="pilcrow">¶</a>
+</li>
+          <li class="compact" id="section-4.2-2.2">
+            <strong>Servicenivåer och beredskap</strong> (garanterade tillgänglighetsnivåer, responstider, beredskap utanför kontorstid), regleras inom respektive federationskontext.<a href="#section-4.2-2.2" class="pilcrow">¶</a>
+</li>
+          <li class="compact" id="section-4.2-2.3">
+            <strong>Underleverantörshantering,</strong> aktörens eget ansvar och annan reglering.<a href="#section-4.2-2.3" class="pilcrow">¶</a>
+</li>
+        </ul>
+</section>
+</div>
 </section>
 </div>
 <div id="authors-addresses">
