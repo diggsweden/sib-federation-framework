@@ -1,0 +1,2 @@
+# Skalskript måste ha LF som radslut för att kunna köras
+*.sh text eol=lf
