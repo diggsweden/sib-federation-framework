@@ -5,7 +5,7 @@ usage() {
   cat <<'EOF'
 Usage:
   tohtml.sh <markdown-file> [-draft [TAG] | -release] [-version <v>] [-lang <code>]
-            [-back <href> <text>] [-nocontact]
+            [-back <href> <text>] [-nocontact] [-plain]
 
 Modes:
   -draft [TAG]   Generate draft HTML. Optional TAG defaults to "main".
@@ -16,11 +16,15 @@ Options:
                  repository that holds the Markdown file (for example
                  -version 0.8). Overrides the -draft/-release destination.
   -lang <code>   Language of the document. With "sv" the lang attribute is
-                 set to "sv" and the fixed English texts are translated.
+                 set to "sv", the fixed English texts are translated and
+                 xml2rfc keeps dashes, quotes and letters as written.
   -back <href> <text>
                  Add a link back to <href>, labelled <text>, under the logo,
                  for example -back ./ "Federationsramverket, version 0.8".
   -nocontact     Leave the contact section at the end of the document empty.
+  -plain         Remove the automatic table captions ("Table 1") and the
+                 headings of the notes before the table of contents, for
+                 documents whose tables and front matter have no headings.
 EOF
 }
 
@@ -37,6 +41,7 @@ lang=""
 back_href=""
 back_text=""
 nocontact=""
+plain=""
 
 # Parse args (flags may appear before or after the file)
 while [ $# -gt 0 ]; do
@@ -76,6 +81,10 @@ while [ $# -gt 0 ]; do
       ;;
     -nocontact)
       nocontact="yes"
+      shift
+      ;;
+    -plain)
+      plain="yes"
       shift
       ;;
     -h|--help)
@@ -132,10 +141,34 @@ series_value=$(
 html_name="${series_value}.html"
 xml_name="${series_value}.xml"
 
+# Runs mmark and xml2rfc in the markdown2rfc image.  xml2rfc writes RFCs, which
+# must be ASCII: it turns dashes and quotes into ASCII and encodes other
+# characters in emphasis, lists, tables and links.  For documents in Swedish
+# that conversion is switched off, so that the text is published as written.
+build_cmd=$(cat <<'EOF'
+mmark "$1" > "$2" || exit 1
+python -c '
+import sys
+from xml2rfc.writers.base import BaseV3Writer
+from xml2rfc.writers.preptool import PrepToolWriter
+BaseV3Writer.downcode = lambda self, replacements=None: None
+PrepToolWriter.check_ascii_text = lambda self, e, p: None
+from xml2rfc.run import main
+sys.argv = ["xml2rfc", "-p", ".", "--html", sys.argv[1]]
+sys.exit(main())
+' "$2"
+EOF
+)
+
 # Run docker from md_dir so the /data mount matches and output files appear there
 (
   cd "$md_dir"
-  docker run --rm -v "$(pwd)":/data danielfett/markdown2rfc "$md_base"
+  if [ "$lang" = "sv" ]; then
+    docker run --rm -v "$(pwd)":/data -w /data --entrypoint sh \
+      danielfett/markdown2rfc -c "$build_cmd" sh "$md_base" "$xml_name"
+  else
+    docker run --rm -v "$(pwd)":/data danielfett/markdown2rfc "$md_base"
+  fi
 )
 
 html_src="$md_dir/$html_name"
@@ -176,6 +209,17 @@ fi
 if [ -n "$nocontact" ]; then
   sed -i.bak '/<address class="vcard">/,/<\/address>/d' "$html_src"
   rm -f "$html_src.bak"
+fi
+
+# Remove automatic table captions and the headings of the front notes
+if [ -n "$plain" ]; then
+  awk '
+    /<caption><a href="#table-[0-9]+" class="selfRef">Table [0-9]+<\/a><\/caption>/ { next }
+    /<section class="note"/ { in_note = 1 }
+    in_note && /<h2[ >]/ { skip = 1 }
+    skip { if (/<\/h2>/) { skip = 0; in_note = 0 }; next }
+    { print }
+  ' "$html_src" > "$html_src.tmp" && mv -f "$html_src.tmp" "$html_src"
 fi
 
 # Language-specific post-processing

@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta content="Common,Latin" name="scripts">
 <meta content="initial-scale=1.0" name="viewport">
-<title>Bilaga B — Tekniskt ramverk – version 0.8 – platshållare</title>
+<title>Bilaga B — Tekniskt ramverk – version 0.8</title>
 <meta content="Johan Tjäder" name="author">
 <meta content="xml2rfc 3.16.0" name="generator">
 <meta content="federationsramverk" name="keyword">
-<meta content="samordnad identitet och beh&#246;righet" name="keyword">
+<meta content="samordnad identitet och behörighet" name="keyword">
 <meta content="sib-ramverk-bilaga-b-tekniskt-ramverk" name="ietf.draft">
 <!-- Generator version information:
   xml2rfc 3.16.0
@@ -28,7 +28,7 @@
     six 1.16.0
     wcwidth 0.2.6
 -->
-<link href="./sib-ramverk-bilaga-b-tekniskt-ramverk.xml" rel="alternate" type="application/rfc+xml">
+<link href="sib-ramverk-bilaga-b-tekniskt-ramverk.xml" rel="alternate" type="application/rfc+xml">
 <link href="#copyright" rel="license">
 <style type="text/css">/*
 
@@ -1216,7 +1216,7 @@ li > p:last-of-type:only-child {
 <dl id="identifiers">
 <dt class="label-published">Publicerad:</dt>
 <dd class="published">
-<time datetime="2026-12-07" class="published">7 december 2026</time>
+<time datetime="2026-12-14" class="published">14 december 2026</time>
     </dd>
 <dt class="label-authors">Författare:</dt>
 <dd class="authors">
@@ -1227,18 +1227,27 @@ li > p:last-of-type:only-child {
 </dd>
 </dl>
 </div>
-<h1 id="title">Bilaga B — Tekniskt ramverk – version 0.8 – platshållare</h1>
+<h1 id="title">Bilaga B — Tekniskt ramverk – version 0.8</h1>
 <section class="note" id="section-note.1">
-      <h2 id="name-sammanfattning">
-<a href="#name-sammanfattning" class="section-name selfRef">Sammanfattning</a>
-      </h2>
-<p id="section-note.1-1">Det här är en platshållare för Bilaga B — Tekniskt ramverk i Federationsramverket, version 0.8 (pilotversion). Platshållaren beskriver vad dokumentet innehåller. Den återger inte dokumentets text och är inte normerande.<a href="#section-note.1-1" class="pilcrow">¶</a></p>
-</section>
-<section class="note" id="section-note.2">
-      <h2 id="name-diarienummer">
-<a href="#name-diarienummer" class="section-name selfRef">Diarienummer</a>
-      </h2>
-<p id="section-note.2-1">&lt;ÅÅÅÅ-nnnn&gt;<a href="#section-note.2-1" class="pilcrow">¶</a></p>
+<p id="section-note.1-1"><strong>Status:</strong> v. 0.8 "pilotversion"<a href="#section-note.1-1" class="pilcrow">¶</a></p>
+<p id="section-note.1-2">I denna bilaga:<a href="#section-note.1-2" class="pilcrow">¶</a></p>
+<ul class="compact note">
+<li class="compact note" id="section-note.1-3.1">
+          <a href="#avsnitt-1-inledning">1. Inledning</a><a href="#section-note.1-3.1" class="pilcrow">¶</a>
+</li>
+        <li class="compact note" id="section-note.1-3.2">
+          <a href="#avsnitt-2-federationsplattformens-tekniska-specifikationer-och-profiler">2. Federationsplattformens tekniska specifikationer och profiler</a><a href="#section-note.1-3.2" class="pilcrow">¶</a>
+</li>
+        <li class="compact note" id="section-note.1-3.3">
+          <a href="#avsnitt-3-tekniska-specifikationer-for-autentisering-och-auktorisation-i-digital-samverkan">3. Tekniska specifikationer för autentisering och auktorisation i digital samverkan</a><a href="#section-note.1-3.3" class="pilcrow">¶</a>
+</li>
+        <li class="compact note" id="section-note.1-3.4">
+          <a href="#avsnitt-4-oppen-kallkod-och-referensimplementationer-ar-informativa-och-utgor-inte-bindande-krav">4. Öppen källkod och referensimplementationer är informativa och utgör inte bindande krav.</a><a href="#section-note.1-3.4" class="pilcrow">¶</a>
+</li>
+        <li class="compact note" id="section-note.1-3.5">
+          <a href="#avsnitt-5-uppdatering">5. Uppdatering</a><a href="#section-note.1-3.5" class="pilcrow">¶</a>
+</li>
+      </ul>
 </section>
 <div id="toc">
 <section id="section-toc.1">
@@ -1247,46 +1256,214 @@ li > p:last-of-type:only-child {
         </h2>
 <nav class="toc"><ul class="compact toc ulBare ulEmpty">
 <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.1">
-            <p id="section-toc.1-1.1.1" class="keepWithNext"><a href="#section-1" class="auto internal xref">1</a>.  <a href="#name-vad-dokumentet-inneh229ller" class="internal xref">Vad dokumentet inneh&#229;ller</a></p>
+            <p id="section-toc.1-1.1.1" class="keepWithNext"><a href="#section-1" class="auto internal xref"></a><a href="#name-1-inledning" class="internal xref">1. Inledning</a></p>
 </li>
           <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.2">
-            <p id="section-toc.1-1.2.1" class="keepWithNext"><a href="#section-2" class="auto internal xref">2</a>.  <a href="#name-vem-dokumentet-riktar-sig-t" class="internal xref">Vem dokumentet riktar sig till</a></p>
+            <p id="section-toc.1-1.2.1" class="keepWithNext"><a href="#section-2" class="auto internal xref"></a><a href="#name-2-federationsplattformens-t" class="internal xref">2. Federationsplattformens tekniska specifikationer och profiler</a></p>
 </li>
           <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.3">
-            <p id="section-toc.1-1.3.1" class="keepWithNext"><a href="#section-3" class="auto internal xref">3</a>.  <a href="#name-hur-dokumentet-h228nger-iho" class="internal xref">Hur dokumentet h&#228;nger ihop med &#246;vriga delar</a></p>
+            <p id="section-toc.1-1.3.1" class="keepWithNext"><a href="#section-3" class="auto internal xref"></a><a href="#name-3-tekniska-specifikationer-" class="internal xref">3. Tekniska specifikationer för autentisering och auktorisation i digital samverkan</a></p>
 </li>
           <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.4">
-            <p id="section-toc.1-1.4.1"><a href="#appendix-A" class="auto internal xref"></a><a href="#name-authors-address" class="internal xref">Kontakt</a></p>
+            <p id="section-toc.1-1.4.1"><a href="#section-4" class="auto internal xref"></a><a href="#name-4-oppen-kallkod-och-referen" class="internal xref">4. Öppen källkod och referensimplementationer är informativa och utgör inte bindande krav.</a></p>
+</li>
+          <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.5">
+            <p id="section-toc.1-1.5.1"><a href="#section-5" class="auto internal xref"></a><a href="#name-5-uppdatering" class="internal xref">5. Uppdatering</a></p>
+</li>
+          <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.6">
+            <p id="section-toc.1-1.6.1"><a href="#appendix-A" class="auto internal xref"></a><a href="#name-authors-address" class="internal xref">Kontakt</a></p>
 </li>
         </ul>
 </nav>
 </section>
 </div>
-<div id="innehall">
+<div id="avsnitt-1-inledning">
 <section id="section-1">
-      <h2 id="name-vad-dokumentet-inneh229ller">
-<a href="#section-1" class="section-number selfRef">1. </a><a href="#name-vad-dokumentet-inneh229ller" class="section-name selfRef">Vad dokumentet inneh&#229;ller</a>
+      <h2 id="name-1-inledning">
+<a href="#name-1-inledning" class="section-name selfRef">1. Inledning</a>
       </h2>
-<p id="section-1-1">Bilaga B anger uttömmande vilka tekniska specifikationer och profiler som är bindande inom federationsplattformen. Hänvisningarna är statiska och versionsbestämda.<a href="#section-1-1" class="pilcrow">¶</a></p>
-<p id="section-1-2">Listan har två grupper: federationsplattformens tekniska specifikationer och profiler, och tekniska specifikationer för autentisering och auktorisation i digital samverkan. För varje specifikation anger bilagan vad den används till, version, publiceringsplats och dokumentägare.<a href="#section-1-2" class="pilcrow">¶</a></p>
-<p id="section-1-3">Bilagan listar också öppen källkod och referensimplementationer. De är informativa och utgör inte bindande krav. Sist anger bilagan hur den uppdateras.<a href="#section-1-3" class="pilcrow">¶</a></p>
+<p id="section-1-1">Denna bilaga anger uttömmande vilka tekniska specifikationer och profiler som är bindande inom federationsplattformen. Samtliga hänvisningar är statiska och versionsbestämda. Ändring hos extern utgivare medför inte i sig ändring i federationsregelverket, ny version blir bindande först efter uttryckligt beslut av ledningsaktören och uppdatering av denna bilaga i enlighet med <a href="https://diggsweden.github.io/sib-federation-framework/0.8/sib-ramverk-bilaga-c-forandringspolicy.html">Bilaga C — Förändringspolicy för federationsramverket</a>.<a href="#section-1-1" class="pilcrow">¶</a></p>
 </section>
 </div>
-<div id="malgrupp">
+<div id="avsnitt-2-federationsplattformens-tekniska-specifikationer-och-profiler">
 <section id="section-2">
-      <h2 id="name-vem-dokumentet-riktar-sig-t">
-<a href="#section-2" class="section-number selfRef">2. </a><a href="#name-vem-dokumentet-riktar-sig-t" class="section-name selfRef">Vem dokumentet riktar sig till</a>
+      <h2 id="name-2-federationsplattformens-t">
+<a href="#name-2-federationsplattformens-t" class="section-name selfRef">2. Federationsplattformens tekniska specifikationer och profiler</a>
       </h2>
-<p id="section-2-1">Bilagan är ett stöd för de parter som tillhandahåller eller ansluter tekniska komponenter: federationsoperatörer, anslutningsoperatörer och federationsmedlemmar. Ledningsaktören beslutar om vilka versioner som är bindande.<a href="#section-2-1" class="pilcrow">¶</a></p>
+<table class="center" id="table-1">
+<thead>
+          <tr>
+            <th class="text-left" rowspan="1" colspan="1">Namn</th>
+            <th class="text-left" rowspan="1" colspan="1">Används till</th>
+            <th class="text-left" rowspan="1" colspan="1">Version (+ status)</th>
+            <th class="text-left" rowspan="1" colspan="1">Publiceringsplats</th>
+            <th class="text-left" rowspan="1" colspan="1">Dokumentägare</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="text-left" rowspan="1" colspan="1">Swedish OpenID Federation Deployment and Interoperability Profile</td>
+            <td class="text-left" rowspan="1" colspan="1">Profilen anger hur federationens aktörer publicerar, hämtar och verifierar metadata samt hur teknisk tillit etableras med stöd av trust anchors, entity statements och trust chains.</td>
+            <td class="text-left" rowspan="1" colspan="1">1.0 (Draft)</td>
+            <td class="text-left" rowspan="1" colspan="1">
+              <a href="https://www.oidc.se/specifications/drafts/swedish-openid-federation-profile-draft.html">https://www.oidc.se/specifications/drafts/swedish-openid-federation-profile-draft.html</a>
+</td>
+            <td class="text-left" rowspan="1" colspan="1">Digg - samordnad identitet och behörighet</td>
+          </tr>
+          <tr>
+            <td class="text-left" rowspan="1" colspan="1">OpenID Federation Organization Identifier Metadata Parameter</td>
+            <td class="text-left" rowspan="1" colspan="1">Anger hur en teknisk komponent kopplas till en organisation genom en standardiserad organisationsidentifierare i federationens metadata.</td>
+            <td class="text-left" rowspan="1" colspan="1">1.0 (Draft)</td>
+            <td class="text-left" rowspan="1" colspan="1">
+              <a href="https://www.oidc.se/openid-federation-organization-identifier/main.html">OpenID Federation Organization Identifier Metadata Parameter 1.0 - draft 01</a>
+</td>
+            <td class="text-left" rowspan="1" colspan="1">Digg - samordnad identitet och behörighet</td>
+          </tr>
+          <tr>
+            <td class="text-left" rowspan="1" colspan="1">OpenId Federation Registration Policy</td>
+            <td class="text-left" rowspan="1" colspan="1">Anger hur tillämpningskrav för registrering deklareras i metadata så att andra parter kan verifiera vilka registreringskrav som har tillämpats för en teknisk komponent.</td>
+            <td class="text-left" rowspan="1" colspan="1">1.0 (Draft)</td>
+            <td class="text-left" rowspan="1" colspan="1">
+              <a href="https://www.oidc.se/openid-federation-registration-policy/main.html">OpenID Federation Registration Policy 1.0 - draft 01</a>
+</td>
+            <td class="text-left" rowspan="1" colspan="1">Digg - samordnad identitet och behörighet</td>
+          </tr>
+        </tbody>
+      </table>
 </section>
 </div>
-<div id="sammanhang">
+<div id="avsnitt-3-tekniska-specifikationer-for-autentisering-och-auktorisation-i-digital-samverkan">
 <section id="section-3">
-      <h2 id="name-hur-dokumentet-h228nger-iho">
-<a href="#section-3" class="section-number selfRef">3. </a><a href="#name-hur-dokumentet-h228nger-iho" class="section-name selfRef">Hur dokumentet h&#228;nger ihop med &#246;vriga delar</a>
+      <h2 id="name-3-tekniska-specifikationer-">
+<a href="#name-3-tekniska-specifikationer-" class="section-name selfRef">3. Tekniska specifikationer för autentisering och auktorisation i digital samverkan</a>
       </h2>
-<p id="section-3-1">Dokumentet är en bilaga till federationsramverkets <a href="https://diggsweden.github.io/sib-federation-framework/0.8/sib-ramverk.html">huvuddokument</a>. Huvuddokumentet beskriver bilagan som huvudbilaga för alla tekniska krav. Bilagan uppdateras enligt <a href="https://diggsweden.github.io/sib-federation-framework/0.8/sib-ramverk-bilaga-c-forandringspolicy.html">Bilaga C &#8212; F&#246;r&#228;ndringspolicy f&#246;r federationsramverket</a>.<a href="#section-3-1" class="pilcrow">¶</a></p>
-<p id="section-3-2">Om bestämmelser i ramverkets dokument är motstridiga gäller en tolkningsordning: huvuddokumentet går före bilagorna, och bilagorna går före kravdokumenten. Tolkningsordningen framgår av avsnitt 4.3 i <a href="https://diggsweden.github.io/sib-federation-framework/0.8/sib-ramverk.html">huvuddokumentet</a>.<a href="#section-3-2" class="pilcrow">¶</a></p>
+<table class="center" id="table-2">
+<thead>
+          <tr>
+            <th class="text-left" rowspan="1" colspan="1">Namn</th>
+            <th class="text-left" rowspan="1" colspan="1">Används till</th>
+            <th class="text-left" rowspan="1" colspan="1">Version</th>
+            <th class="text-left" rowspan="1" colspan="1">Publiceringsplats</th>
+            <th class="text-left" rowspan="1" colspan="1">Dokumentägare</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="text-left" rowspan="1" colspan="1">The Swedish OpenID Connect Profile</td>
+            <td class="text-left" rowspan="1" colspan="1">Detta är den svenska profilen för OpenID Connect. Profilen anger hur OpenID Connect används för autentisering och identitetsintyg i svensk kontext.</td>
+            <td class="text-left" rowspan="1" colspan="1">1.0</td>
+            <td class="text-left" rowspan="1" colspan="1">
+              <a href="https://www.oidc.se/specifications/swedish-oidc-profile-1_0.html">https://www.oidc.se/specifications/swedish-oidc-profile-1_0.html</a>
+</td>
+            <td class="text-left" rowspan="1" colspan="1">Swedish OpenID Connect Working Group</td>
+          </tr>
+          <tr>
+            <td class="text-left" rowspan="1" colspan="1">Claims and Scopes Specification for the Swedish OpenID Connect Profile</td>
+            <td class="text-left" rowspan="1" colspan="1">Specifikationen anger claims och scopes för den svenska OpenID Connect-profilen. Den används för att skapa en gemensam semantik för de uppgifter som begärs, lämnas ut och tolkas i OIDC-baserade flöden</td>
+            <td class="text-left" rowspan="1" colspan="1">1.0</td>
+            <td class="text-left" rowspan="1" colspan="1">
+              <a href="https://www.oidc.se/specifications/swedish-oidc-claims-specification-1_0.html">https://www.oidc.se/specifications/swedish-oidc-claims-specification-1_0.html</a>
+</td>
+            <td class="text-left" rowspan="1" colspan="1">Swedish OpenID Connect Working Group</td>
+          </tr>
+          <tr>
+            <td class="text-left" rowspan="1" colspan="1">Authentication Request Parameter Extensions for the Swedish OpenID Connect Profile</td>
+            <td class="text-left" rowspan="1" colspan="1">Specifikationen anger svenska tilläggsparametrar för OpenID Connect-autentiseringsbegäran. Den används när en förlitande part behöver uttrycka särskilda krav för autentiseringen.</td>
+            <td class="text-left" rowspan="1" colspan="1">1.1</td>
+            <td class="text-left" rowspan="1" colspan="1">
+              <a href="https://www.oidc.se/specifications/request-parameter-extensions-1_1.html">https://www.oidc.se/specifications/request-parameter-extensions-1_1.html</a>
+</td>
+            <td class="text-left" rowspan="1" colspan="1">Swedish OpenID Connect Working Group</td>
+          </tr>
+          <tr>
+            <td class="text-left" rowspan="1" colspan="1">Signature Extension for OpenID Connect</td>
+            <td class="text-left" rowspan="1" colspan="1">Specifikationen anger hur OpenID Connect kan användas som stöd för elektronisk underskrift. Den används när en OIDC-baserad identitets- eller autentiseringsprocess behöver kopplas till en signeringsbegäran.</td>
+            <td class="text-left" rowspan="1" colspan="1">1.1</td>
+            <td class="text-left" rowspan="1" colspan="1">
+              <a href="https://www.oidc.se/specifications/oidc-signature-extension-1_1.html">https://www.oidc.se/specifications/oidc-signature-extension-1_1.html</a>
+</td>
+            <td class="text-left" rowspan="1" colspan="1">Swedish OpenID Connect Working Group</td>
+          </tr>
+          <tr>
+            <td class="text-left" rowspan="1" colspan="1">OpenID Connect Profile for Sweden Connect</td>
+            <td class="text-left" rowspan="1" colspan="1">Profilen bygger vidare på den svenska OpenID Connect-profilen och anger kompletterande krav för säkerhet och interoperabilitet.</td>
+            <td class="text-left" rowspan="1" colspan="1">1.0</td>
+            <td class="text-left" rowspan="1" colspan="1">
+              <a href="https://docs.swedenconnect.se/technical-framework/latest/OpenID_Connect_Profile_for_Sweden_Connect.html">OpenID Connect Profile for Sweden Connect</a>
+</td>
+            <td class="text-left" rowspan="1" colspan="1">Myndigheten för digital förvaltning</td>
+          </tr>
+          <tr>
+            <td class="text-left" rowspan="1" colspan="1">Ena OAuth 2.0 Profile Interoperability Profile</td>
+            <td class="text-left" rowspan="1" colspan="1">Profilen för OAuth 2.0 används inom Ena och i lösningar som samverkar med stöd av federationsplattformen. Profilen anger säkerhets- och interoperabilitetskrav för klienter, auktorisationsservrar och skyddade resurser vid åtkomst till API:er.</td>
+            <td class="text-left" rowspan="1" colspan="1">1.0 (Draft)</td>
+            <td class="text-left" rowspan="1" colspan="1">
+              <a href="https://ena-infrastructure.github.io/specifications/ena-oauth2-profile.html">https://ena-infrastructure.github.io/specifications/ena-oauth2-profile.html</a>
+</td>
+            <td class="text-left" rowspan="1" colspan="1">Myndigheten för digital förvaltning</td>
+          </tr>
+          <tr>
+            <td class="text-left" rowspan="1" colspan="1">Ena OAuth 2.0 Token Exchange Profile for Chaining Identity and Authorization</td>
+            <td class="text-left" rowspan="1" colspan="1">Profil anger hur OAuth 2.0 Token Exchange används för kedjade tjänste- och API-anrop i. Den används när identitets- och behörighets attribut behöver föras vidare eller härledas mellan flera tjänster.</td>
+            <td class="text-left" rowspan="1" colspan="1">1.0 (Draft)</td>
+            <td class="text-left" rowspan="1" colspan="1">
+              <a href="https://ena-infrastructure.github.io/specifications/ena-oauth2-chaining.html">https://ena-infrastructure.github.io/specifications/ena-oauth2-chaining.html</a>
+</td>
+            <td class="text-left" rowspan="1" colspan="1">Myndigheten för digital förvaltning</td>
+          </tr>
+        </tbody>
+      </table>
+</section>
+</div>
+<div id="avsnitt-4-oppen-kallkod-och-referensimplementationer-ar-informativa-och-utgor-inte-bindande-krav">
+<section id="section-4">
+      <h2 id="name-4-oppen-kallkod-och-referen">
+<a href="#name-4-oppen-kallkod-och-referen" class="section-name selfRef">4. Öppen källkod och referensimplementationer är informativa och utgör inte bindande krav.</a>
+      </h2>
+<table class="center" id="table-3">
+<thead>
+          <tr>
+            <th class="text-left" rowspan="1" colspan="1">Repository</th>
+            <th class="text-left" rowspan="1" colspan="1">Används till</th>
+            <th class="text-left" rowspan="1" colspan="1">Innehåll</th>
+            <th class="text-left" rowspan="1" colspan="1">Publiceringsplats</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="text-left" rowspan="1" colspan="1">swedenconnect/openid-federation-commons</td>
+            <td class="text-left" rowspan="1" colspan="1">Innehåller gemensamma komponenter för OpenID Federation. Det kan användas som stöd vid implementation av metadata, entity statements, trust chains och verifiering av federationsinformation.</td>
+            <td class="text-left" rowspan="1" colspan="1">Baskomponenter</td>
+            <td class="text-left" rowspan="1" colspan="1">
+              <a href="https://github.com/swedenconnect/openid-federation-commons">https://github.com/swedenconnect/openid-federation-commons</a>
+</td>
+          </tr>
+          <tr>
+            <td class="text-left" rowspan="1" colspan="1">swedenconnect/openid-federation-services</td>
+            <td class="text-left" rowspan="1" colspan="1">Innehåller tjänstekomponenter för OpenID Federation. Det kan användas som stöd vid implementation eller analys av federationstjänster, metadatahantering och tillitsfunktioner.</td>
+            <td class="text-left" rowspan="1" colspan="1">Federationstjänster</td>
+            <td class="text-left" rowspan="1" colspan="1">
+              <a href="https://github.com/swedenconnect/openid-federation-services">https://github.com/swedenconnect/openid-federation-services</a>
+</td>
+          </tr>
+          <tr>
+            <td class="text-left" rowspan="1" colspan="1">swedenconnect/openid-federation-tooling</td>
+            <td class="text-left" rowspan="1" colspan="1">Innehåller verktyg för OpenID Federation. Det kan användas som stöd vid test, felsökning och validering av metadata, entity statements och trust chains.</td>
+            <td class="text-left" rowspan="1" colspan="1">Stödverktyg</td>
+            <td class="text-left" rowspan="1" colspan="1">
+              <a href="https://github.com/swedenconnect/openid-federation-tooling">https://github.com/swedenconnect/openid-federation-tooling</a>
+</td>
+          </tr>
+        </tbody>
+      </table>
+</section>
+</div>
+<div id="avsnitt-5-uppdatering">
+<section id="section-5">
+      <h2 id="name-5-uppdatering">
+<a href="#name-5-uppdatering" class="section-name selfRef">5. Uppdatering</a>
+      </h2>
+<p id="section-5-1">Uppdatering av denna bilaga sker i enlighet med <a href="https://diggsweden.github.io/sib-federation-framework/0.8/sib-ramverk-bilaga-c-forandringspolicy.html">Bilaga C — Förändringspolicy för federationsramverket</a>. Uppdatering av versionsreferenser som medför nya eller skärpta krav på befintliga anslutna parter klassificeras som minst en väsentlig ändring.<a href="#section-5-1" class="pilcrow">¶</a></p>
 </section>
 </div>
 <div id="authors-addresses">
